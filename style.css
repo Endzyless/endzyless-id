@@ -1194,6 +1194,94 @@ nav .btn-kontak {
     transition: none;
   }
 
+   /* =================================
+   STORE TESTIMONIALS
+================================= */
+
+.store-testimonials {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 22px;
+  margin: 25px 0;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--gold);
+  border-radius: 14px;
+}
+
+.testimonial-icon {
+  width: 60px;
+  height: 60px;
+  background: var(--soft-blue);
+  color: var(--blue);
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.testimonial-icon svg {
+  width: 30px;
+  height: 30px;
+}
+
+.testimonial-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.testimonial-info strong {
+  font-family: 'Poppins', sans-serif;
+  font-size: 36px;
+  font-weight: 800;
+  color: var(--blue);
+  line-height: 1.2;
+}
+
+.testimonial-info span {
+  color: var(--black);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.testimonial-info small {
+  color: var(--text);
+  font-size: 12px;
+}
+
+
+/* TESTIMONIALS MOBILE */
+
+@media (max-width: 768px) {
+
+  .store-testimonials {
+    padding: 16px;
+    gap: 12px;
+  }
+
+  .testimonial-icon {
+    width: 48px;
+    height: 48px;
+  }
+
+  .testimonial-icon svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .testimonial-info strong {
+    font-size: 28px;
+  }
+
+  .testimonial-info span {
+    font-size: 12px;
+  }
+
+}
   .floating-whatsapp:hover {
     transform: none;
   }
