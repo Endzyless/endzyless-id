@@ -1,0 +1,512 @@
+/* ========================================
+   ENDZYLESS - SERVICES STYLESHEET
+   Version 1.0
+======================================== */
+
+
+/* BREADCRUMB */
+
+.sm-breadcrumb {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 24px 0;
+  font-size: 13px;
+  color: #667085;
+}
+
+.sm-breadcrumb a {
+  color: #667085;
+  text-decoration: none;
+}
+
+.sm-breadcrumb a:hover {
+  color: #014CE7;
+}
+
+.sm-breadcrumb svg {
+  width: 14px;
+  height: 14px;
+}
+
+.sm-breadcrumb span {
+  color: #014CE7;
+  font-weight: 600;
+}
+
+
+/* HERO SECTION */
+
+.sm-hero {
+  position: relative;
+  text-align: center;
+  padding: 85px 30px;
+  background: linear-gradient(
+    135deg,
+    #EEF4FF 0%,
+    #FFFFFF 50%,
+    #F4F0FF 100%
+  );
+  border: 1px solid #E5E7EB;
+  border-radius: 24px;
+  overflow: hidden;
+}
+
+.sm-hero h2 {
+  font-size: clamp(36px, 6vw, 64px);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -2px;
+  color: #101828;
+  margin: 20px 0;
+}
+
+.sm-hero h2 span {
+  background: linear-gradient(
+    90deg,
+    #014CE7,
+    #5A37E7
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.sm-hero p {
+  max-width: 620px;
+  margin: 0 auto;
+  color: #667085;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.sm-hero-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 30px;
+}
+
+
+/* BUSINESS BENEFITS */
+
+.sm-benefits {
+  padding: 90px 0;
+  text-align: center;
+}
+
+.sm-benefits h2,
+.sm-platform h2 {
+  font-size: clamp(28px, 4vw, 42px);
+  line-height: 1.3;
+  color: #101828;
+  margin: 14px 0;
+}
+
+.sm-benefits h2 span,
+.sm-platform h2 span {
+  color: #014CE7;
+}
+
+.sm-benefits > p,
+.sm-platform > p {
+  max-width: 650px;
+  margin: 0 auto;
+  color: #667085;
+  line-height: 1.8;
+}
+
+.sm-benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 38px;
+}
+
+.sm-benefit-card {
+  background: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  border-radius: 16px;
+  padding: 26px 20px;
+  text-align: left;
+  transition: transform 0.3s ease,
+              box-shadow 0.3s ease,
+              border-color 0.3s ease;
+}
+
+.sm-benefit-card:hover {
+  transform: translateY(-6px);
+  border-color: #397ED9;
+  box-shadow: 0 12px 30px rgba(1, 76, 231, 0.08);
+}
+
+.sm-benefit-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  background: #EEF4FF;
+  color: #014CE7;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.sm-benefit-icon svg {
+  width: 25px;
+  height: 25px;
+}
+
+.sm-benefit-card h3 {
+  font-size: 17px;
+  color: #101828;
+  margin-bottom: 10px;
+}
+
+.sm-benefit-card p {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #667085;
+}
+
+
+/* PLATFORM SECTION */
+
+.sm-platform {
+  padding: 60px 0 90px;
+  text-align: center;
+}
+
+.sm-platform-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+  max-width: 950px;
+  margin: 40px auto 0;
+}
+
+.sm-platform-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  border-radius: 22px;
+  padding: 32px;
+  text-align: left;
+  transition: transform 0.3s ease,
+              box-shadow 0.3s ease;
+  box-shadow: 0 5px 20px rgba(16, 24, 40, 0.04);
+}
+
+.sm-platform-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(16, 24, 40, 0.08);
+}
+
+.sm-platform-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 66px;
+  height: 66px;
+  border-radius: 17px;
+  margin-bottom: 24px;
+}
+
+.sm-platform-icon svg {
+  width: 34px;
+  height: 34px;
+}
+
+.sm-instagram {
+  color: #FFFFFF;
+  background: linear-gradient(
+    135deg,
+    #FFB933,
+    #E1306C,
+    #833AB4
+  );
+}
+
+.sm-tiktok {
+  background: #101010;
+  color: #FFFFFF;
+}
+
+.sm-platform-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #5A37E7;
+  margin-bottom: 10px;
+}
+
+.sm-platform-card h3 {
+  font-size: 25px;
+  color: #101828;
+  line-height: 1.4;
+  margin-bottom: 14px;
+}
+
+.sm-platform-card > p {
+  font-size: 15px;
+  color: #667085;
+  line-height: 1.8;
+}
+
+
+/* PLATFORM FEATURE LIST */
+
+.sm-feature-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  list-style: none;
+  padding: 0;
+  margin: 26px 0;
+}
+
+.sm-feature-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: #344054;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.sm-feature-list svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  color: #014CE7;
+  margin-top: 2px;
+}
+
+
+/* PLATFORM PRICE */
+
+.sm-price {
+  padding-top: 24px;
+  border-top: 1px solid #E5E7EB;
+  margin-top: auto;
+  margin-bottom: 24px;
+}
+
+.sm-price > span {
+  display: block;
+  color: #667085;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.sm-price strong {
+  font-size: clamp(26px, 4vw, 36px);
+  color: #014CE7;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+.sm-price small {
+  font-size: 13px;
+  color: #667085;
+}
+
+
+/* PLATFORM BUTTON */
+
+.sm-platform-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  box-sizing: border-box;
+  gap: 10px;
+  margin-top: auto;
+  text-align: center;
+}
+
+.sm-platform-button svg {
+  width: 18px;
+  height: 18px;
+}
+
+
+/* TIKTOK COMING SOON */
+
+.sm-coming-soon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  text-align: center;
+  background: #F8FAFC;
+  border: 1px dashed #D0D5DD;
+  border-radius: 16px;
+  padding: 35px 20px;
+  margin: 28px 0;
+  min-height: 180px;
+}
+
+.sm-coming-soon > svg {
+  width: 36px;
+  height: 36px;
+  color: #5A37E7;
+  margin-bottom: 15px;
+}
+
+.sm-coming-soon h4 {
+  font-size: 22px;
+  color: #101828;
+  margin: 0 0 10px;
+}
+
+.sm-coming-soon p {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #667085;
+  max-width: 250px;
+}
+
+
+/* TABLET RESPONSIVE */
+
+@media (max-width: 900px) {
+
+  .sm-benefits-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sm-platform-grid {
+    gap: 20px;
+  }
+
+  .sm-platform-card {
+    padding: 25px;
+  }
+
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+  .sm-breadcrumb {
+    font-size: 11px;
+    padding: 20px 0;
+    gap: 5px;
+  }
+
+  .sm-breadcrumb svg {
+    width: 12px;
+    height: 12px;
+  }
+
+  .sm-hero {
+    padding: 50px 20px;
+    border-radius: 18px;
+  }
+
+  .sm-hero h2 {
+    font-size: 34px;
+    letter-spacing: -1.2px;
+  }
+
+  .sm-hero p {
+    font-size: 14px;
+  }
+
+  .sm-hero-buttons {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .sm-hero-buttons a {
+    justify-content: center;
+  }
+
+  .sm-benefits {
+    padding: 55px 0;
+  }
+
+  .sm-benefits-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 25px;
+  }
+
+  .sm-benefit-card {
+    padding: 18px 14px;
+    border-radius: 12px;
+  }
+
+  .sm-benefit-card h3 {
+    font-size: 14px;
+  }
+
+  .sm-benefit-card p {
+    font-size: 12px;
+  }
+
+  .sm-benefit-icon {
+    width: 42px;
+    height: 42px;
+    margin-bottom: 15px;
+  }
+
+  .sm-benefit-icon svg {
+    width: 21px;
+    height: 21px;
+  }
+
+  .sm-platform {
+    padding: 30px 0 55px;
+  }
+
+  .sm-platform-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    margin-top: 28px;
+  }
+
+  .sm-platform-card {
+    padding: 24px;
+    border-radius: 18px;
+  }
+
+  .sm-platform-card h3 {
+    font-size: 23px;
+  }
+
+  .sm-platform-card > p {
+    font-size: 14px;
+  }
+
+  .sm-price strong {
+    font-size: 30px;
+  }
+
+}
+
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .sm-benefit-card,
+  .sm-platform-card {
+    transition: none;
+  }
+
+  .sm-benefit-card:hover,
+  .sm-platform-card:hover {
+    transform: none;
+  }
+
+}
