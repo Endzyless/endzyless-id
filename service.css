@@ -1,7 +1,7 @@
-/* ========================================
+/* =========================================
    ENDZYLESS - SERVICES STYLESHEET
-   Version 1.0
-======================================== */
+   VERSION 2.0
+========================================= */
 
 
 /* BREADCRUMB */
@@ -41,7 +41,7 @@
 .sm-hero {
   position: relative;
   text-align: center;
-  padding: 85px 30px;
+  padding: 90px 35px;
   background: linear-gradient(
     135deg,
     #EEF4FF 0%,
@@ -49,17 +49,18 @@
     #F4F0FF 100%
   );
   border: 1px solid #E5E7EB;
-  border-radius: 24px;
+  border-radius: 26px;
   overflow: hidden;
 }
 
 .sm-hero h2 {
-  font-size: clamp(36px, 6vw, 64px);
+  max-width: 900px;
+  margin: 20px auto;
+  font-size: clamp(32px, 5vw, 56px);
+  line-height: 1.25;
   font-weight: 700;
-  line-height: 1.2;
-  letter-spacing: -2px;
+  letter-spacing: -1.8px;
   color: #101828;
-  margin: 20px 0;
 }
 
 .sm-hero h2 span {
@@ -74,8 +75,8 @@
 }
 
 .sm-hero p {
-  max-width: 620px;
-  margin: 0 auto;
+  max-width: 680px;
+  margin: 14px auto;
   color: #667085;
   font-size: 16px;
   line-height: 1.9;
@@ -86,37 +87,194 @@
   justify-content: center;
   flex-wrap: wrap;
   gap: 14px;
-  margin-top: 30px;
+  margin-top: 32px;
 }
 
 
-/* BUSINESS BENEFITS */
+/* GENERAL SECTION STYLES */
 
-.sm-benefits {
-  padding: 90px 0;
+.sm-problems,
+.sm-solution,
+.sm-benefits,
+.sm-trust,
+.sm-audience,
+.sm-platform {
+  padding: 80px 0;
   text-align: center;
 }
 
+.sm-problems h2,
+.sm-solution h2,
 .sm-benefits h2,
+.sm-trust h2,
+.sm-audience h2,
 .sm-platform h2 {
   font-size: clamp(28px, 4vw, 42px);
+  font-weight: 700;
   line-height: 1.3;
+  letter-spacing: -1px;
   color: #101828;
-  margin: 14px 0;
+  margin: 15px 0;
 }
 
+.sm-problems h2 span,
+.sm-solution h2 span,
 .sm-benefits h2 span,
+.sm-trust h2 span,
+.sm-audience h2 span,
 .sm-platform h2 span {
   color: #014CE7;
 }
 
+.sm-problems > p,
+.sm-solution > p,
 .sm-benefits > p,
+.sm-trust > p,
+.sm-audience > p,
 .sm-platform > p {
-  max-width: 650px;
-  margin: 0 auto;
+  max-width: 680px;
+  margin: 12px auto;
+  font-size: 15px;
+  line-height: 1.9;
   color: #667085;
-  line-height: 1.8;
 }
+
+
+/* CUSTOMER PROBLEMS */
+
+.sm-problems-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 36px;
+}
+
+.sm-problem-card {
+  background: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  border-radius: 18px;
+  padding: 26px;
+  text-align: left;
+  transition: 0.3s ease;
+}
+
+.sm-problem-card > svg {
+  width: 28px;
+  height: 28px;
+  color: #D97706;
+  margin-bottom: 18px;
+}
+
+.sm-problem-card h3 {
+  font-size: 17px;
+  line-height: 1.5;
+  color: #101828;
+  margin: 0 0 10px;
+}
+
+.sm-problem-card p {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #667085;
+  margin: 0;
+}
+
+.sm-problem-card:hover {
+  transform: translateY(-5px);
+  border-color: #FFB933;
+  box-shadow: 0 10px 25px rgba(16, 24, 40, 0.06);
+}
+
+.sm-problem-message {
+  max-width: 850px;
+  margin: 30px auto 0;
+  padding: 22px 25px;
+  background: #FFF8E8;
+  border: 1px solid #FFE2A3;
+  border-radius: 14px;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.8;
+  color: #805500;
+}
+
+
+/* SOLUTION SECTION */
+
+.sm-solution {
+  background: linear-gradient(
+    135deg,
+    #EEF4FF,
+    #F5F1FF
+  );
+  border: 1px solid #E0E7FF;
+  border-radius: 26px;
+  padding: 65px 35px;
+}
+
+.sm-process-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 38px;
+}
+
+.sm-process-card {
+  position: relative;
+  background: #FFFFFF;
+  border: 1px solid #E0E7FF;
+  border-radius: 18px;
+  padding: 35px 22px 28px;
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.sm-process-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(1, 76, 231, 0.08);
+}
+
+.sm-step {
+  position: absolute;
+  top: 14px;
+  right: 17px;
+  font-size: 23px;
+  font-weight: 700;
+  color: #D5E2FF;
+}
+
+.sm-process-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  background: #EEF4FF;
+  color: #014CE7;
+  border-radius: 17px;
+  margin: 0 auto 20px;
+}
+
+.sm-process-icon svg {
+  width: 30px;
+  height: 30px;
+}
+
+.sm-process-card h3 {
+  color: #101828;
+  font-size: 19px;
+  margin: 0 0 12px;
+}
+
+.sm-process-card p {
+  color: #667085;
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+
+/* BUSINESS BENEFITS */
 
 .sm-benefits-grid {
   display: grid;
@@ -128,16 +286,14 @@
 .sm-benefit-card {
   background: #FFFFFF;
   border: 1px solid #E5E7EB;
-  border-radius: 16px;
-  padding: 26px 20px;
+  border-radius: 18px;
+  padding: 25px 20px;
   text-align: left;
-  transition: transform 0.3s ease,
-              box-shadow 0.3s ease,
-              border-color 0.3s ease;
+  transition: 0.3s ease;
 }
 
 .sm-benefit-card:hover {
-  transform: translateY(-6px);
+  transform: translateY(-5px);
   border-color: #397ED9;
   box-shadow: 0 12px 30px rgba(1, 76, 231, 0.08);
 }
@@ -151,7 +307,7 @@
   background: #EEF4FF;
   color: #014CE7;
   border-radius: 12px;
-  margin-bottom: 20px;
+  margin-bottom: 18px;
 }
 
 .sm-benefit-icon svg {
@@ -161,64 +317,176 @@
 
 .sm-benefit-card h3 {
   font-size: 17px;
+  line-height: 1.5;
   color: #101828;
-  margin-bottom: 10px;
+  margin: 0 0 10px;
 }
 
 .sm-benefit-card p {
   font-size: 14px;
   line-height: 1.8;
   color: #667085;
+  margin: 0;
 }
 
 
-/* PLATFORM SECTION */
+/* WHY ENDZYLESS */
+
+.sm-trust {
+  background: #101828;
+  border-radius: 26px;
+  padding: 65px 35px;
+}
+
+.sm-trust .section-label {
+  color: #FFB933;
+}
+
+.sm-trust h2 {
+  color: #FFFFFF;
+}
+
+.sm-trust h2 span {
+  color: #FFB933;
+}
+
+.sm-trust > p {
+  color: #D0D5DD;
+}
+
+.sm-trust-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 35px;
+}
+
+.sm-trust-card {
+  padding: 26px 20px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  text-align: left;
+  transition: 0.3s ease;
+}
+
+.sm-trust-card:hover {
+  background: rgba(255, 255, 255, 0.09);
+  border-color: #FFB933;
+}
+
+.sm-trust-card > svg {
+  width: 29px;
+  height: 29px;
+  color: #FFB933;
+  margin-bottom: 18px;
+}
+
+.sm-trust-card h3 {
+  font-size: 17px;
+  color: #FFFFFF;
+  line-height: 1.5;
+  margin: 0 0 10px;
+}
+
+.sm-trust-card p {
+  color: #D0D5DD;
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+
+/* TARGET CUSTOMERS */
+
+.sm-audience-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  max-width: 850px;
+  margin: 35px auto 0;
+}
+
+.sm-audience-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 12px;
+  min-height: 120px;
+  padding: 20px 12px;
+  background: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  border-radius: 16px;
+  transition: 0.3s ease;
+}
+
+.sm-audience-item svg {
+  width: 30px;
+  height: 30px;
+  color: #014CE7;
+}
+
+.sm-audience-item span {
+  font-size: 14px;
+  font-weight: 600;
+  color: #344054;
+}
+
+.sm-audience-item:hover {
+  background: #EEF4FF;
+  border-color: #397ED9;
+  transform: translateY(-4px);
+}
+
+
+/* PLATFORM SELECTION */
 
 .sm-platform {
-  padding: 60px 0 90px;
-  text-align: center;
+  padding: 55px 0 80px;
+  border-top: 1px solid #E5E7EB;
 }
 
 .sm-platform-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 28px;
-  max-width: 950px;
-  margin: 40px auto 0;
+  gap: 26px;
+  max-width: 850px;
+  margin: 38px auto 0;
 }
 
 .sm-platform-card {
-  position: relative;
   display: flex;
   flex-direction: column;
+  align-items: center;
+  text-align: center;
   background: #FFFFFF;
   border: 1px solid #E5E7EB;
   border-radius: 22px;
-  padding: 32px;
-  text-align: left;
-  transition: transform 0.3s ease,
-              box-shadow 0.3s ease;
+  padding: 38px 30px;
   box-shadow: 0 5px 20px rgba(16, 24, 40, 0.04);
+  transition: 0.3s ease;
 }
 
 .sm-platform-card:hover {
   transform: translateY(-6px);
-  box-shadow: 0 15px 35px rgba(16, 24, 40, 0.08);
+  border-color: #397ED9;
+  box-shadow: 0 15px 35px rgba(1, 76, 231, 0.08);
 }
 
 .sm-platform-icon {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 66px;
-  height: 66px;
-  border-radius: 17px;
+  width: 80px;
+  height: 80px;
+  border-radius: 22px;
   margin-bottom: 24px;
 }
 
 .sm-platform-icon svg {
-  width: 34px;
-  height: 34px;
+  width: 40px;
+  height: 40px;
 }
 
 .sm-instagram {
@@ -236,95 +504,28 @@
   color: #FFFFFF;
 }
 
-.sm-platform-label {
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 2px;
-  color: #5A37E7;
-  margin-bottom: 10px;
-}
-
 .sm-platform-card h3 {
-  font-size: 25px;
+  font-size: 24px;
   color: #101828;
   line-height: 1.4;
-  margin-bottom: 14px;
+  margin: 0 0 14px;
 }
 
 .sm-platform-card > p {
+  max-width: 320px;
+  color: #667085;
   font-size: 15px;
-  color: #667085;
   line-height: 1.8;
+  margin: 0 0 28px;
 }
-
-
-/* PLATFORM FEATURE LIST */
-
-.sm-feature-list {
-  display: flex;
-  flex-direction: column;
-  gap: 15px;
-  list-style: none;
-  padding: 0;
-  margin: 26px 0;
-}
-
-.sm-feature-list li {
-  display: flex;
-  align-items: flex-start;
-  gap: 10px;
-  color: #344054;
-  font-size: 14px;
-  line-height: 1.6;
-}
-
-.sm-feature-list svg {
-  width: 18px;
-  height: 18px;
-  flex-shrink: 0;
-  color: #014CE7;
-  margin-top: 2px;
-}
-
-
-/* PLATFORM PRICE */
-
-.sm-price {
-  padding-top: 24px;
-  border-top: 1px solid #E5E7EB;
-  margin-top: auto;
-  margin-bottom: 24px;
-}
-
-.sm-price > span {
-  display: block;
-  color: #667085;
-  font-size: 13px;
-  margin-bottom: 8px;
-}
-
-.sm-price strong {
-  font-size: clamp(26px, 4vw, 36px);
-  color: #014CE7;
-  font-weight: 700;
-  letter-spacing: -1px;
-}
-
-.sm-price small {
-  font-size: 13px;
-  color: #667085;
-}
-
-
-/* PLATFORM BUTTON */
 
 .sm-platform-button {
   display: flex;
   align-items: center;
   justify-content: center;
+  gap: 10px;
   width: 100%;
   box-sizing: border-box;
-  gap: 10px;
   margin-top: auto;
   text-align: center;
 }
@@ -335,58 +536,29 @@
 }
 
 
-/* TIKTOK COMING SOON */
-
-.sm-coming-soon {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  flex: 1;
-  text-align: center;
-  background: #F8FAFC;
-  border: 1px dashed #D0D5DD;
-  border-radius: 16px;
-  padding: 35px 20px;
-  margin: 28px 0;
-  min-height: 180px;
-}
-
-.sm-coming-soon > svg {
-  width: 36px;
-  height: 36px;
-  color: #5A37E7;
-  margin-bottom: 15px;
-}
-
-.sm-coming-soon h4 {
-  font-size: 22px;
-  color: #101828;
-  margin: 0 0 10px;
-}
-
-.sm-coming-soon p {
-  font-size: 14px;
-  line-height: 1.8;
-  color: #667085;
-  max-width: 250px;
-}
-
-
 /* TABLET RESPONSIVE */
 
 @media (max-width: 900px) {
 
-  .sm-benefits-grid {
+  .sm-problems-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sm-benefits-grid,
+  .sm-trust-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sm-process-grid {
+    gap: 14px;
+  }
+
+  .sm-process-card {
+    padding: 30px 15px 22px;
   }
 
   .sm-platform-grid {
     gap: 20px;
-  }
-
-  .sm-platform-card {
-    padding: 25px;
   }
 
 }
@@ -397,8 +569,8 @@
 @media (max-width: 600px) {
 
   .sm-breadcrumb {
+    padding: 18px 0;
     font-size: 11px;
-    padding: 20px 0;
     gap: 5px;
   }
 
@@ -408,17 +580,18 @@
   }
 
   .sm-hero {
-    padding: 50px 20px;
+    padding: 45px 20px;
     border-radius: 18px;
   }
 
   .sm-hero h2 {
-    font-size: 34px;
-    letter-spacing: -1.2px;
+    font-size: 30px;
+    letter-spacing: -1px;
   }
 
   .sm-hero p {
     font-size: 14px;
+    line-height: 1.8;
   }
 
   .sm-hero-buttons {
@@ -431,33 +604,85 @@
     justify-content: center;
   }
 
-  .sm-benefits {
-    padding: 55px 0;
+  .sm-problems,
+  .sm-benefits,
+  .sm-audience,
+  .sm-platform {
+    padding: 50px 0;
   }
 
-  .sm-benefits-grid {
+  .sm-problems h2,
+  .sm-solution h2,
+  .sm-benefits h2,
+  .sm-trust h2,
+  .sm-audience h2,
+  .sm-platform h2 {
+    font-size: 27px;
+    letter-spacing: -0.6px;
+  }
+
+  .sm-problems > p,
+  .sm-solution > p,
+  .sm-benefits > p,
+  .sm-trust > p,
+  .sm-audience > p,
+  .sm-platform > p {
+    font-size: 14px;
+  }
+
+  .sm-problems-grid,
+  .sm-benefits-grid,
+  .sm-trust-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 12px;
     margin-top: 25px;
   }
 
-  .sm-benefit-card {
+  .sm-problem-card,
+  .sm-benefit-card,
+  .sm-trust-card {
     padding: 18px 14px;
-    border-radius: 12px;
+    border-radius: 13px;
   }
 
-  .sm-benefit-card h3 {
+  .sm-problem-card h3,
+  .sm-benefit-card h3,
+  .sm-trust-card h3 {
     font-size: 14px;
   }
 
-  .sm-benefit-card p {
-    font-size: 12px;
+  .sm-problem-card p,
+  .sm-benefit-card p,
+  .sm-trust-card p {
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  .sm-problem-message {
+    padding: 18px;
+    font-size: 13px;
+  }
+
+  .sm-solution,
+  .sm-trust {
+    padding: 40px 18px;
+    border-radius: 20px;
+  }
+
+  .sm-process-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+    margin-top: 25px;
+  }
+
+  .sm-process-card {
+    padding: 28px 20px;
   }
 
   .sm-benefit-icon {
     width: 42px;
     height: 42px;
-    margin-bottom: 15px;
+    margin-bottom: 14px;
   }
 
   .sm-benefit-icon svg {
@@ -465,18 +690,35 @@
     height: 21px;
   }
 
-  .sm-platform {
-    padding: 30px 0 55px;
+  .sm-audience-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+    margin-top: 25px;
+  }
+
+  .sm-audience-item {
+    min-height: 100px;
+    padding: 15px 8px;
+    border-radius: 12px;
+  }
+
+  .sm-audience-item svg {
+    width: 25px;
+    height: 25px;
+  }
+
+  .sm-audience-item span {
+    font-size: 12px;
   }
 
   .sm-platform-grid {
     grid-template-columns: 1fr;
-    gap: 22px;
-    margin-top: 28px;
+    gap: 20px;
+    margin-top: 25px;
   }
 
   .sm-platform-card {
-    padding: 24px;
+    padding: 30px 24px;
     border-radius: 18px;
   }
 
@@ -488,8 +730,25 @@
     font-size: 14px;
   }
 
-  .sm-price strong {
-    font-size: 30px;
+}
+
+
+/* SMALL MOBILE */
+
+@media (max-width: 360px) {
+
+  .sm-problems-grid,
+  .sm-benefits-grid,
+  .sm-trust-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .sm-audience-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sm-hero h2 {
+    font-size: 27px;
   }
 
 }
@@ -499,12 +758,20 @@
 
 @media (prefers-reduced-motion: reduce) {
 
+  .sm-problem-card,
+  .sm-process-card,
   .sm-benefit-card,
+  .sm-trust-card,
+  .sm-audience-item,
   .sm-platform-card {
     transition: none;
   }
 
+  .sm-problem-card:hover,
+  .sm-process-card:hover,
   .sm-benefit-card:hover,
+  .sm-trust-card:hover,
+  .sm-audience-item:hover,
   .sm-platform-card:hover {
     transform: none;
   }
