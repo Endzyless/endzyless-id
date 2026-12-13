@@ -1,6 +1,6 @@
 /* =========================================
    ENDZYLESS - SOCIAL MEDIA MANAGEMENT
-   VERSION 4.0
+   VERSION 5.0
 ========================================= */
 
 
@@ -214,7 +214,8 @@
   margin: 12px auto;
   font-size: 14px;
   line-height: 1.8;
-  color: #667085;
+  color: #475467;
+  opacity: 1;
 }
 
 
@@ -289,8 +290,9 @@
 .sm-problem-card p {
   font-size: 13px;
   line-height: 1.75;
-  color: #667085;
+  color: #475467;
   margin: 0;
+  opacity: 1;
 }
 
 .sm-problem-card:hover {
@@ -375,10 +377,11 @@
 }
 
 .sm-process-card p {
-  color: #667085;
+  color: #475467;
   font-size: 13px;
   line-height: 1.75;
   margin: 0;
+  opacity: 1;
 }
 
 
@@ -434,8 +437,9 @@
 .sm-benefit-card p {
   font-size: 13px;
   line-height: 1.75;
-  color: #667085;
+  color: #475467;
   margin: 0;
+  opacity: 1;
 }
 
 
@@ -459,6 +463,7 @@
 
 .sm-trust > p {
   color: #D0D5DD;
+  opacity: 1;
 }
 
 .sm-trust-grid {
@@ -491,10 +496,11 @@
 }
 
 .sm-trust-card p {
-  color: #D0D5DD;
+  color: #E4E7EC;
   font-size: 13px;
   line-height: 1.75;
   margin: 0;
+  opacity: 1;
 }
 
 
@@ -518,6 +524,8 @@
   background: #FFFFFF;
   border: 1px solid #E5E7EB;
   border-radius: 12px;
+  transition: background 0.25s ease,
+              border-color 0.25s ease;
 }
 
 .sm-audience-item svg {
@@ -549,9 +557,10 @@
 .sm-platform-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
+  align-items: stretch;
+  gap: 24px;
   max-width: 800px;
-  margin: 28px auto 0;
+  margin: 32px auto 0;
 }
 
 .sm-platform-card {
@@ -560,74 +569,125 @@
   align-items: center;
   background: #FFFFFF;
   border: 1px solid #E5E7EB;
-  border-radius: 18px;
-  padding: 28px 24px;
+  border-radius: 20px;
+  padding: 32px 26px;
   text-align: center;
+  min-width: 0;
+  margin: 0;
+  opacity: 1;
   box-shadow: 0 4px 15px rgba(16, 24, 40, 0.04);
+  transition: border-color 0.25s ease,
+              box-shadow 0.25s ease,
+              transform 0.25s ease;
 }
 
 .sm-platform-card:hover {
   border-color: #397ED9;
+  box-shadow: 0 8px 24px rgba(1, 76, 231, 0.08);
+  transform: translateY(-3px);
 }
 
-.sm-platform-icon {
+
+/* INSTAGRAM & TIKTOK LOGOS */
+
+.sm-platform .sm-platform-icon.sm-instagram,
+.sm-platform .sm-platform-icon.sm-tiktok {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 64px;
-  height: 64px;
-  border-radius: 18px;
-  margin-bottom: 18px;
+  width: 72px;
+  height: 72px;
+  padding: 0;
+  margin: 0 auto 22px;
+  background: none;
+  background-image: none;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  opacity: 1;
+  flex-shrink: 0;
 }
 
-.sm-platform-icon svg {
-  width: 32px;
-  height: 32px;
+.sm-platform .sm-platform-icon.sm-instagram svg,
+.sm-platform .sm-platform-icon.sm-tiktok svg {
+  display: block;
+  width: 72px;
+  height: 72px;
+  max-width: 100%;
+  padding: 0;
+  margin: 0;
+  background: none;
+  border: none;
+  box-shadow: none;
+  opacity: 1;
+  stroke: none;
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
 }
 
-.sm-instagram {
-  color: #FFFFFF;
-  background: linear-gradient(
-    135deg,
-    #FFB933,
-    #E1306C,
-    #833AB4
-  );
+.sm-platform .sm-instagram svg rect[stroke],
+.sm-platform .sm-instagram svg circle[stroke] {
+  stroke: #FFFFFF;
+  stroke-width: 3;
 }
 
-.sm-tiktok {
-  color: #FFFFFF;
-  background: #101010;
+.sm-platform .sm-instagram svg rect[fill="none"],
+.sm-platform .sm-instagram svg circle[fill="none"] {
+  fill: none;
 }
+
+.sm-platform .sm-tiktok svg path {
+  stroke: none;
+}
+
+.sm-platform-card:hover .sm-platform-icon svg {
+  transform: scale(1.06);
+}
+
+
+/* PLATFORM CONTENT */
 
 .sm-platform-card h3 {
   font-size: 21px;
+  font-weight: 700;
   line-height: 1.4;
   color: #101828;
   margin: 0 0 12px;
+  opacity: 1;
 }
 
-.sm-platform-card > p {
+.sm-platform .sm-platform-card > p {
   max-width: 300px;
   font-size: 14px;
   line-height: 1.8;
-  color: #667085;
-  margin: 0 0 22px;
+  color: #475467;
+  margin: 0 0 24px;
+  opacity: 1;
+  flex: 1;
 }
 
-.sm-platform-button {
+
+/* PLATFORM BUTTONS */
+
+.sm-platform .sm-platform-button {
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 8px;
   width: 100%;
+  min-height: 44px;
+  padding: 12px 16px;
   margin-top: auto;
   font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  box-sizing: border-box;
 }
 
 .sm-platform-button svg {
   width: 16px;
   height: 16px;
+  flex-shrink: 0;
 }
 
 
@@ -826,15 +886,35 @@
 
   .sm-platform-grid {
     grid-template-columns: 1fr;
-    gap: 16px;
+    gap: 18px;
+    max-width: 440px;
   }
 
   .sm-platform-card {
-    padding: 24px 20px;
+    padding: 28px 20px;
+    border-radius: 18px;
   }
 
   .sm-platform-card h3 {
     font-size: 20px;
+  }
+
+  .sm-platform .sm-platform-icon.sm-instagram,
+  .sm-platform .sm-platform-icon.sm-tiktok {
+    width: 64px;
+    height: 64px;
+    margin-bottom: 18px;
+  }
+
+  .sm-platform .sm-platform-icon.sm-instagram svg,
+  .sm-platform .sm-platform-icon.sm-tiktok svg {
+    width: 64px;
+    height: 64px;
+  }
+
+  .sm-platform .sm-platform-card > p {
+    font-size: 13px;
+    line-height: 1.8;
   }
 
 }
@@ -871,136 +951,19 @@
 @media (prefers-reduced-motion: reduce) {
 
   .sm-problem-card,
-  .sm-benefit-card {
+  .sm-benefit-card,
+  .sm-audience-item,
+  .sm-platform-card,
+  .sm-platform-icon svg {
     transition: none;
   }
 
-}
-
-<div class="sm-platform-icon sm-tiktok">
-
-  <svg viewBox="0 0 48 48" width="48" height="48"
-       role="img" aria-label="TikTok">
-
-    <rect width="48" height="48"
-          rx="12" fill="#000000"/>
-
-    <g transform="translate(9,8) scale(1.3)">
-
-      <path fill="#25F4EE"
-        transform="translate(-1,1)"
-        d="M16.6 3c.3 2.6 1.8 4.2 4.4 4.4v3.1c-1.5.1-2.9-.4-4.4-1.3v6.1c0 7.8-8.5 10.2-12 4.6-2.3-3.7-.9-10.2 6.4-10.5v3.3c-.6.1-1.2.2-1.8.4-1.7.6-2.7 1.7-2.4 3.5.6 3.4 6.8 4.4 6.3-2.2V3z"/>
-
-      <path fill="#FE2C55"
-        transform="translate(1,0.7)"
-        d="M16.6 3c.3 2.6 1.8 4.2 4.4 4.4v3.1c-1.5.1-2.9-.4-4.4-1.3v6.1c0 7.8-8.5 10.2-12 4.6-2.3-3.7-.9-10.2 6.4-10.5v3.3c-.6.1-1.2.2-1.8.4-1.7.6-2.7 1.7-2.4 3.5.6 3.4 6.8 4.4 6.3-2.2V3z"/>
-
-      <path fill="#FFFFFF"
-        d="M16.6 3c.3 2.6 1.8 4.2 4.4 4.4v3.1c-1.5.1-2.9-.4-4.4-1.3v6.1c0 7.8-8.5 10.2-12 4.6-2.3-3.7-.9-10.2 6.4-10.5v3.3c-.6.1-1.2.2-1.8.4-1.7.6-2.7 1.7-2.4 3.5.6 3.4 6.8 4.4 6.3-2.2V3z"/>
-
-    </g>
-
-  </svg>
-
-</div>
-
-/* ==========================================
-   PLATFORM SELECTION - FINAL FIX
-========================================== */
-
-.sm-platform-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 24px;
-  align-items: stretch;
-}
-
-.sm-platform-card {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-  box-sizing: border-box;
-  min-width: 0;
-  height: 100%;
-}
-
-/* Instagram & TikTok Logos */
-
-.sm-platform-icon.sm-instagram,
-.sm-platform-icon.sm-tiktok {
-  width: 72px;
-  height: 72px;
-  padding: 0;
-  background: transparent;
-  border: none;
-  box-shadow: none;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  margin: 0 auto 20px;
-}
-
-.sm-platform-icon.sm-instagram svg,
-.sm-platform-icon.sm-tiktok svg {
-  display: block;
-  width: 64px;
-  height: 64px;
-  max-width: none;
-  flex-shrink: 0;
-  stroke: none;
-  transition: transform 0.3s ease;
-}
-
-.sm-platform-icon.sm-instagram svg rect[stroke],
-.sm-platform-icon.sm-instagram svg circle[stroke] {
-  stroke: #FFFFFF;
-  stroke-width: 3;
-}
-
-.sm-platform-card:hover .sm-platform-icon svg {
-  transform: scale(1.08);
-}
-
-/* Platform Content */
-
-.sm-platform-card h3 {
-  margin-bottom: 12px;
-}
-
-.sm-platform-card p {
-  flex: 1;
-}
-
-.sm-platform-button {
-  width: 100%;
-  margin-top: 20px;
-  box-sizing: border-box;
-}
-
-/* Mobile Responsive */
-
-@media (max-width: 600px) {
-
-  .sm-platform-grid {
-    grid-template-columns: 1fr;
-    gap: 20px;
-  }
-
-  .sm-platform-card {
-    height: auto;
-  }
-
-  .sm-platform-icon.sm-instagram,
-  .sm-platform-icon.sm-tiktok {
-    width: 64px;
-    height: 64px;
-  }
-
-  .sm-platform-icon.sm-instagram svg,
-  .sm-platform-icon.sm-tiktok svg {
-    width: 56px;
-    height: 56px;
+  .sm-platform-card:hover,
+  .sm-platform-card:hover .sm-platform-icon svg {
+    transform: none;
   }
 
 }
+
+
+/* END OF SOCIAL MEDIA MANAGEMENT CSS */
