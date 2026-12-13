@@ -7,7 +7,7 @@
 
   <title>Endzyless</title>
 
-  <link rel="stylesheet" href="style.css?v=23">
+  <link rel="stylesheet" href="style.css?v=24">
 
   <script src="https://unpkg.com/lucide@latest"></script>
 </head>
@@ -659,6 +659,64 @@
 
   </script>
 
+  <!-- SCROLL REVEAL ANIMATION -->
+
+<script>
+
+  if ('IntersectionObserver' in window &&
+      !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+
+    const revealElements = document.querySelectorAll(
+      '.hero-content, .hero-visual, .about, .philosophy-card, .product-card, .service-card, .why-endzyless, .contact'
+    );
+
+    const revealObserver = new IntersectionObserver(
+      function(entries) {
+
+        entries.forEach(function(entry) {
+
+          if (entry.isIntersecting) {
+
+            entry.target.classList.add('active');
+
+            revealObserver.unobserve(entry.target);
+
+          }
+
+        });
+
+      },
+
+      {
+        threshold: 0.1
+      }
+
+    );
+
+    revealElements.forEach(function(element) {
+
+      element.classList.add('reveal');
+
+      revealObserver.observe(element);
+
+    });
+
+    document.querySelectorAll(
+      '.philosophy-card, .service-card'
+    ).forEach(function(card) {
+
+      const index = Array.from(
+        card.parentElement.children
+      ).indexOf(card);
+
+      card.style.transitionDelay = (index * 0.15) + 's';
+
+    });
+
+  }
+
+</script>
+  
 </body>
 
 </html>
