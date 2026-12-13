@@ -4,8 +4,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>Endzyless</title>
-  <link rel="stylesheet" href="style.css?v=19">
+
+  <link rel="stylesheet" href="style.css?v=20">
+
   <script src="https://unpkg.com/lucide@latest"></script>
 </head>
 
@@ -17,28 +20,35 @@
 
     <div class="brand">
 
-      <img src="logo endzyless.png"
-           alt="Endzyless"
-           style="width:45px; height:45px; border-radius:50%; object-fit:cover; display:block;">
+      <img src="logo endzyless.png" alt="Endzyless">
 
       <h1>Endzyless</h1>
 
     </div>
 
-  <button class="menu-toggle"
-        aria-label="Buka menu"
-        aria-expanded="false"
-        aria-controls="navbar">
-  ☰
-</button>
+    <button class="menu-toggle"
+            aria-label="Buka menu"
+            aria-expanded="false"
+            aria-controls="navbar">
 
-<nav id="navbar">
-  <a href="index.html">Home</a>
-  <a href="#produk">Produk</a>
-  <a href="#layanan">Layanan</a>
-  <a href="#tentang">Tentang</a>
-  <a href="#kontak" class="btn-kontak">Kontak</a>
-</nav>
+      <i data-lucide="menu"></i>
+
+    </button>
+
+    <nav id="navbar">
+
+      <a href="index.html">Home</a>
+      <a href="#produk">Produk</a>
+      <a href="#layanan">Layanan</a>
+      <a href="#tentang">Tentang</a>
+
+      <a href="#kontak" class="btn-kontak">
+        Kontak
+        <i data-lucide="arrow-up-right"></i>
+      </a>
+
+    </nav>
+
   </header>
 
 
@@ -46,71 +56,86 @@
 
     <!-- HERO SECTION -->
 
-<section class="hero">
+    <section class="hero">
 
-  <div class="hero-content">
+      <div class="hero-content">
 
-    <span class="hero-label">
-      DIGITAL & BUSINESS SOLUTIONS
-    </span>
+        <span class="hero-label">
+          DIGITAL &amp; BUSINESS SOLUTIONS
+        </span>
 
-    <h2>
-      One Brand.<br>
-      <span>Endless Solutions.</span>
-    </h2>
+        <h2>
+          One Brand.<br>
+          <span>Endless Solutions.</span>
+        </h2>
 
-    <div class="hero-line"></div>
+        <div class="hero-line"></div>
 
-    <p>
-      Endzyless hadir untuk mempermudah kebutuhan digital,
-      mendukung kreativitas, dan membantu bisnis berkembang
-      melalui berbagai produk, layanan, serta solusi
-      dalam satu ekosistem.
-    </p>
+        <p>
+          Endzyless hadir untuk mempermudah kebutuhan digital,
+          mendukung kreativitas, dan membantu bisnis berkembang
+          melalui berbagai produk, layanan, serta solusi
+          dalam satu ekosistem.
+        </p>
 
-    <div class="hero-buttons">
+        <div class="hero-buttons">
 
-      <a href="#produk" class="btn-primary">
-        Jelajahi Endzyless ↗
-      </a>
+          <a href="#produk" class="btn-primary">
+            Jelajahi Endzyless
+            <i data-lucide="arrow-up-right"></i>
+          </a>
 
-      <a href="#tentang" class="btn-secondary">
-        Tentang Kami
-      </a>
+          <a href="#tentang" class="btn-secondary">
+            Tentang Kami
+          </a>
 
-    </div>
+        </div>
 
-  </div>
-
-  <div class="hero-visual">
-
-    <div class="ecosystem">
-
-      <div class="ecosystem-center">
-        <img src="logo endzyless.png" alt="Endzyless">
       </div>
 
-      <div class="ecosystem-item technology">
-        Technology
+      <div class="hero-visual">
+
+        <div class="ecosystem">
+
+          <div class="ecosystem-center">
+
+            <img src="logo endzyless.png" alt="Endzyless">
+
+          </div>
+
+          <div class="ecosystem-item technology">
+
+            <i data-lucide="cpu"></i>
+            Technology
+
+          </div>
+
+          <div class="ecosystem-item business">
+
+            <i data-lucide="briefcase-business"></i>
+            Business
+
+          </div>
+
+          <div class="ecosystem-item creativity">
+
+            <i data-lucide="palette"></i>
+            Creativity
+
+          </div>
+
+          <div class="ecosystem-item digital-store">
+
+            <i data-lucide="shopping-bag"></i>
+            Digital Store
+
+          </div>
+
+        </div>
+
       </div>
 
-      <div class="ecosystem-item business">
-        Business
-      </div>
-
-      <div class="ecosystem-item creativity">
-        Creativity
-      </div>
-
-      <div class="ecosystem-item digital-store">
-        Digital Store
-      </div>
-
-    </div>
-
-  </div>
-
-</section>
+    </section>
 
 
     <!-- ABOUT ENDZYLESS -->
@@ -148,8 +173,14 @@
       </p>
 
       <div class="about-quote">
-        One Brand<br>
-        <span>Endless Solutions</span>
+
+        <i data-lucide="quote"></i>
+
+        <div>
+          One Brand<br>
+          <span>Endless Solutions</span>
+        </div>
+
       </div>
 
     </section>
@@ -173,7 +204,9 @@
 
         <div class="philosophy-card premium">
 
-          <span class="philosophy-number">01</span>
+          <div class="philosophy-icon">
+            <i data-lucide="gem"></i>
+          </div>
 
           <h3>Premium Quality.</h3>
 
@@ -186,7 +219,9 @@
 
         <div class="philosophy-card accessible">
 
-          <span class="philosophy-number">02</span>
+          <div class="philosophy-icon">
+            <i data-lucide="globe"></i>
+          </div>
 
           <h3>Accessible Solutions.</h3>
 
@@ -199,7 +234,9 @@
 
         <div class="philosophy-card endless">
 
-          <span class="philosophy-number">03</span>
+          <div class="philosophy-icon">
+            <i data-lucide="infinity"></i>
+          </div>
 
           <h3>Endless Possibilities.</h3>
 
@@ -238,8 +275,7 @@
 
         <img src="logo endzyless store.png"
              alt="Endzyless Store"
-             class="product-logo"
-             style="width:50px; height:50px; object-fit:contain; border-radius:12px; display:block;">
+             class="product-logo">
 
         <span class="product-label">
           DIGITAL STORE
@@ -256,15 +292,31 @@
 
         <div class="product-tags">
 
-          <span>Premium Apps</span>
-          <span>Gaming</span>
-          <span>Entertainment</span>
-          <span>Digital Products</span>
+          <span>
+            <i data-lucide="gem"></i>
+            Premium Apps
+          </span>
+
+          <span>
+            <i data-lucide="gamepad-2"></i>
+            Gaming
+          </span>
+
+          <span>
+            <i data-lucide="film"></i>
+            Entertainment
+          </span>
+
+          <span>
+            <i data-lucide="package"></i>
+            Digital Products
+          </span>
 
         </div>
 
         <a href="store.html" class="product-button">
-          Kunjungi Store ↗
+          Kunjungi Store
+          <i data-lucide="arrow-up-right"></i>
         </a>
 
       </div>
@@ -272,56 +324,60 @@
     </section>
 
 
-  <!-- OUR SERVICES -->
+    <!-- OUR SERVICES -->
 
-<section class="services" id="layanan">
+    <section class="services" id="layanan">
 
-  <span class="section-label">
-    OUR SERVICES
-  </span>
+      <span class="section-label">
+        OUR SERVICES
+      </span>
 
-  <h2>
-    Solutions for <span>Every Need</span>
-  </h2>
+      <h2>
+        Solutions for <span>Every Need</span>
+      </h2>
 
-  <p class="services-description">
-    Solusi kreatif dan digital untuk kebutuhan
-    personal dan perkembangan bisnis.
-  </p>
-
-  <div class="services-grid">
-
-    <div class="service-card">
-
-      <span class="service-number">01</span>
-
-      <h3>Social Media Management</h3>
-
-      <p>
-        Pengelolaan Instagram, pembuatan
-        konten, dan strategi media sosial
-        untuk bisnis.
+      <p class="services-description">
+        Solusi kreatif dan digital untuk kebutuhan
+        personal dan perkembangan bisnis.
       </p>
 
-    </div>
+      <div class="services-grid">
 
-    <div class="service-card">
+        <div class="service-card">
 
-      <span class="service-number">02</span>
+          <div class="service-icon">
+            <i data-lucide="smartphone"></i>
+          </div>
 
-      <h3>Photo &amp; Video Editing</h3>
+          <h3>Social Media Management</h3>
 
-      <p>
-        Jasa editing foto dan video untuk
-        kebutuhan personal, konten digital,
-        dan promosi bisnis.
-      </p>
+          <p>
+            Pengelolaan Instagram, pembuatan
+            konten, dan strategi media sosial
+            untuk bisnis.
+          </p>
 
-    </div>
+        </div>
 
-  </div>
+        <div class="service-card">
 
-</section>
+          <div class="service-icon">
+            <i data-lucide="clapperboard"></i>
+          </div>
+
+          <h3>Photo &amp; Video Editing</h3>
+
+          <p>
+            Jasa editing foto dan video untuk
+            kebutuhan personal, konten digital,
+            dan promosi bisnis.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
 
 
     <!-- WHY ENDZYLESS -->
@@ -343,7 +399,9 @@
 
         <div class="why-item">
 
-          <span>✓</span>
+          <div class="why-icon">
+            <i data-lucide="layers"></i>
+          </div>
 
           <div>
             <h3>Integrated Solutions</h3>
@@ -354,7 +412,9 @@
 
         <div class="why-item">
 
-          <span>✓</span>
+          <div class="why-icon">
+            <i data-lucide="shield-check"></i>
+          </div>
 
           <div>
             <h3>Quality &amp; Value</h3>
@@ -365,7 +425,9 @@
 
         <div class="why-item">
 
-          <span>✓</span>
+          <div class="why-icon">
+            <i data-lucide="zap"></i>
+          </div>
 
           <div>
             <h3>Easy Accessibility</h3>
@@ -376,7 +438,9 @@
 
         <div class="why-item">
 
-          <span>✓</span>
+          <div class="why-icon">
+            <i data-lucide="trending-up"></i>
+          </div>
 
           <div>
             <h3>Continuous Growth</h3>
@@ -409,16 +473,22 @@
 
       <div class="contact-buttons">
 
-       <a href="https://wa.me/6285141179499"
-   target="_blank"
-   rel="noopener noreferrer"
-   class="contact-primary">
-  Hubungi Kami ↗
-</a>
+        <a href="https://wa.me/6285141179499"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="contact-primary">
 
-        <a href="#layanan"
-           class="contact-secondary">
+          <i data-lucide="message-circle"></i>
+          Hubungi Kami
+          <i data-lucide="arrow-up-right"></i>
+
+        </a>
+
+        <a href="#layanan" class="contact-secondary">
+
           Jelajahi Layanan
+          <i data-lucide="arrow-right"></i>
+
         </a>
 
       </div>
@@ -428,95 +498,130 @@
   </main>
 
 
-<!-- FOOTER -->
+  <!-- FOOTER -->
 
-<footer class="site-footer">
+  <footer class="site-footer">
 
-  <div class="footer-grid">
+    <div class="footer-grid">
 
-    <div class="footer-brand">
+      <div class="footer-brand">
 
-      <img src="logo endzyless.png"
-           alt="Endzyless"
-           style="width:50px; height:50px; border-radius:50%; object-fit:cover;">
+        <img src="logo endzyless.png" alt="Endzyless">
 
-      <h2>Endzyless</h2>
+        <h2>Endzyless</h2>
 
-      <p class="footer-slogan">
-        One Brand. Endless Solutions.
-      </p>
+        <p class="footer-slogan">
+          One Brand. Endless Solutions.
+        </p>
 
-      <p>
-        Digital &amp; Business Solutions
-      </p>
+        <p>
+          Digital &amp; Business Solutions
+        </p>
+
+      </div>
+
+      <div class="footer-links">
+
+        <h3>Explore</h3>
+
+        <a href="index.html">Home</a>
+        <a href="#produk">Produk</a>
+        <a href="#layanan">Layanan</a>
+        <a href="#tentang">Tentang Kami</a>
+
+      </div>
+
+      <div class="footer-links">
+
+        <h3>Connect</h3>
+
+        <a href="https://www.instagram.com/endzyless.id/"
+           target="_blank"
+           rel="noopener noreferrer">
+
+          <i data-lucide="instagram"></i>
+          Instagram @endzyless.id
+
+        </a>
+
+        <a href="https://wa.me/6285141179499"
+           target="_blank"
+           rel="noopener noreferrer">
+
+          <i data-lucide="message-circle"></i>
+          WhatsApp 0851-4117-9499
+
+        </a>
+
+      </div>
 
     </div>
 
-    <div class="footer-links">
-
-      <h3>Explore</h3>
-
-      <a href="index.html">Home</a>
-      <a href="#produk">Produk</a>
-      <a href="#layanan">Layanan</a>
-      <a href="#tentang">Tentang Kami</a>
-
+    <div class="footer-bottom">
+      © 2026 Endzyless. All rights reserved.
     </div>
 
-    <div class="footer-links">
+  </footer>
 
-      <h3>Connect</h3>
 
-      <a href="https://www.instagram.com/endzyless.id/"
-         target="_blank"
-         rel="noopener noreferrer">
-        Instagram @endzyless.id
-      </a>
-
-      <a href="https://wa.me/6285141179499"
-         target="_blank"
-         rel="noopener noreferrer">
-        WhatsApp 0851-4117-9499
-      </a>
-
-    </div>
-
-  </div>
-
-  <div class="footer-bottom">
-    © 2026 Endzyless. All rights reserved.
-  </div>
-
-</footer>
+  <!-- JAVASCRIPT -->
 
   <script>
 
-  const menuToggle = document.querySelector('.menu-toggle');
-  const navbar = document.querySelector('#navbar');
+    const menuToggle = document.querySelector('.menu-toggle');
+    const navbar = document.querySelector('#navbar');
 
-  menuToggle.addEventListener('click', function() {
+    function refreshIcons() {
 
-    const isOpen = navbar.classList.toggle('active');
+      if (window.lucide) {
+        window.lucide.createIcons();
+      }
 
-    menuToggle.textContent = isOpen ? '✕' : '☰';
-    menuToggle.setAttribute('aria-expanded', isOpen);
+    }
 
-  });
+    function updateMenu(isOpen) {
 
-  navbar.querySelectorAll('a').forEach(function(link) {
+      const iconName = isOpen ? 'x' : 'menu';
 
-    link.addEventListener('click', function() {
+      menuToggle.innerHTML = window.lucide
+        ? '<i data-lucide="' + iconName + '"></i>'
+        : (isOpen ? '✕' : '☰');
 
-      navbar.classList.remove('active');
-      menuToggle.textContent = '☰';
-      menuToggle.setAttribute('aria-expanded', 'false');
+      menuToggle.setAttribute('aria-expanded', isOpen);
+
+      menuToggle.setAttribute(
+        'aria-label',
+        isOpen ? 'Tutup menu' : 'Buka menu'
+      );
+
+      refreshIcons();
+
+    }
+
+    menuToggle.addEventListener('click', function() {
+
+      const isOpen = navbar.classList.toggle('active');
+
+      updateMenu(isOpen);
 
     });
 
-  });
+    navbar.querySelectorAll('a').forEach(function(link) {
 
-</script>
-  
+      link.addEventListener('click', function() {
+
+        navbar.classList.remove('active');
+
+        updateMenu(false);
+
+      });
+
+    });
+
+    updateMenu(false);
+
+  </script>
+
 </body>
 
 </html>
