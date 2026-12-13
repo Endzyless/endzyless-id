@@ -22,7 +22,8 @@ header {
 header img {
   width: 45px;
   height: 45px;
-  object-fit: contain;
+  object-fit: cover;
+  border-radius: 50%;
 }
 
 header h1 {
