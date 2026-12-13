@@ -73,3 +73,41 @@ footer {
   color: #666666;
   font-size: 14px;
 }
+
+/* Navbar Endzyless */
+
+header {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  background: #ffffff;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #171717;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+nav a:hover {
+  color: #7c3aed;
+}
+
+.btn-kontak {
+  background: #facc15;
+  padding: 12px 20px;
+  border-radius: 8px;
+}
