@@ -964,3 +964,48 @@ button, input, select, textarea {
   }
 
 }
+
+/* ECOSYSTEM ANIMATION */
+
+@keyframes floating {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.ecosystem-item {
+  animation: floating 4s ease-in-out infinite;
+  transition: box-shadow 0.3s, filter 0.3s;
+}
+
+.technology {
+  animation-delay: 0s;
+}
+
+.business {
+  animation-delay: 0.8s;
+}
+
+.creativity {
+  animation-delay: 1.6s;
+}
+
+.digital-store {
+  animation-delay: 2.4s;
+}
+
+.ecosystem-item:hover {
+  animation-play-state: paused;
+  filter: brightness(1.1);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ecosystem-item {
+    animation: none;
+  }
+}
