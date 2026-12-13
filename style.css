@@ -1,0 +1,75 @@
+/* Pengaturan dasar website */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #ffffff;
+  color: #171717;
+  font-family: Arial, sans-serif;
+}
+
+/* Bagian header */
+header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 20px 8%;
+  border-bottom: 1px solid #eeeeee;
+}
+
+header img {
+  width: 45px;
+  height: 45px;
+  object-fit: contain;
+}
+
+header h1 {
+  font-size: 24px;
+  color: #2563eb;
+}
+
+/* Bagian isi utama */
+main {
+  max-width: 1100px;
+  margin: auto;
+  padding: 60px 24px;
+}
+
+h2 {
+  font-size: 32px;
+  color: #171717;
+}
+
+p {
+  color: #666666;
+  line-height: 1.6;
+}
+
+/* Kotak produk */
+main a {
+  display: block;
+  background: #f5f3ff;
+  border: 1px solid #ddd6fe;
+  border-left: 5px solid #7c3aed;
+  border-radius: 16px;
+  padding: 24px;
+  text-decoration: none;
+  color: #171717;
+  transition: 0.3s;
+}
+
+main a:hover {
+  background: #fef9c3;
+  transform: translateY(-4px);
+}
+
+/* Bagian footer */
+footer {
+  text-align: center;
+  padding: 24px;
+  border-top: 1px solid #eeeeee;
+  color: #666666;
+  font-size: 14px;
+}
