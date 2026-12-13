@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Endzyless</title>
-  <link rel="stylesheet" href="style.css?v=12">
+  <link rel="stylesheet" href="style.css?v=13">
 </head>
 
 <body>
@@ -456,6 +456,34 @@
 
 </footer>
 
+  <script>
+
+  const menuToggle = document.querySelector('.menu-toggle');
+  const navbar = document.querySelector('#navbar');
+
+  menuToggle.addEventListener('click', function() {
+
+    const isOpen = navbar.classList.toggle('active');
+
+    menuToggle.textContent = isOpen ? '✕' : '☰';
+    menuToggle.setAttribute('aria-expanded', isOpen);
+
+  });
+
+  navbar.querySelectorAll('a').forEach(function(link) {
+
+    link.addEventListener('click', function() {
+
+      navbar.classList.remove('active');
+      menuToggle.textContent = '☰';
+      menuToggle.setAttribute('aria-expanded', 'false');
+
+    });
+
+  });
+
+</script>
+  
 </body>
 
 </html>
