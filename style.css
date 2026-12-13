@@ -179,3 +179,58 @@ nav a:hover {
   text-decoration: none;
   margin: 0;
 }
+
+/* ABOUT ENDZYLESS */
+
+.about {
+  padding: 70px 0;
+  border-top: 1px solid #eeeeee;
+  scroll-margin-top: 30px;
+}
+
+.section-label {
+  color: #5a37e7;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.about h2 {
+  font-size: clamp(30px, 5vw, 48px);
+  line-height: 1.2;
+  color: #000000;
+  margin: 20px 0;
+}
+
+.about h2 span {
+  color: #014ce7;
+}
+
+.about-line {
+  width: 60px;
+  height: 4px;
+  background: #ffb933;
+  border-radius: 10px;
+  margin-bottom: 25px;
+}
+
+.about p {
+  max-width: 750px;
+  font-size: 16px;
+  line-height: 1.8;
+  color: #555555;
+}
+
+.about-quote {
+  background: #f4f6ff;
+  padding: 30px;
+  border-radius: 16px;
+  margin-top: 30px;
+  font-size: 30px;
+  font-weight: bold;
+  color: #014ce7;
+}
+
+.about-quote span {
+  color: #5a37e7;
+}
