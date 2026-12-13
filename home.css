@@ -321,8 +321,10 @@
   color: var(--home-gold);
 }
 
-.home-marquee:hover .marquee-track,
-.home-marquee:focus-within .marquee-track,
+.home-marquee .marquee-track {
+  animation-play-state: running;
+}
+
 .home-marquee.is-paused .marquee-track {
   animation-play-state: paused;
 }
