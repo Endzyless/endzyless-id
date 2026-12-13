@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap');
+
 /* =================================
    ENDZYLESS - BRAND COLORS
 ================================= */
@@ -34,8 +36,7 @@ body {
   margin: 0;
   background: var(--white);
   color: var(--black);
-  font-family: Arial, sans-serif;
-  -webkit-font-smoothing: antialiased;
+ font-family: 'Plus Jakarta Sans', sans-serif;
 }
 
 main {
@@ -819,4 +820,18 @@ nav .btn-kontak {
     margin-top: 10px;
   }
 
+}
+
+/* BRAND TYPOGRAPHY */
+
+h1, h2, h3 {
+  font-family: 'Poppins', sans-serif;
+}
+
+.hero h2 {
+  font-weight: 800;
+}
+
+button, input, select, textarea {
+  font-family: inherit;
 }
