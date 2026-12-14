@@ -1575,3 +1575,46 @@
   }
 
 }
+
+/* =================================
+   STORE BANNER - TEXT IMPROVEMENT
+================================= */
+
+.home-page .store-banner-content h3 {
+  color: #FFFFFF;
+}
+
+.home-page .store-banner-content p {
+  color: #E0E9FF;
+  opacity: 1;
+}
+
+.home-page .store-brand span {
+  color: #FFB933;
+}
+
+.home-page .store-banner .testimonial-info strong {
+  color: #FFB933;
+}
+
+.home-page .store-banner .testimonial-info span {
+  color: #FFFFFF;
+}
+
+.home-page .store-banner .testimonial-info small {
+  color: #C5D4F5;
+}
+
+.home-page .store-banner .store-testimonials {
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.home-page .store-banner .product-button {
+  background: #FFB933;
+  color: #101828;
+}
+
+.home-page .store-banner .product-button:hover {
+  background: #FFC95C;
+  color: #101828;
+}
