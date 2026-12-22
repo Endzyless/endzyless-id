@@ -2284,3 +2284,51 @@
   }
 
 }
+
+/* =================================
+   ENDZYLESS - LOGO CIRCLE FIX
+================================= */
+
+/* 1. Logo Navbar Kiri Atas */
+.home-page header img {
+  border-radius: 50% !important;
+  background: transparent !important;
+  padding: 0 !important;
+  object-fit: contain;
+}
+
+/* 2. Logo Utama / Hero */
+.home-page .ecosystem-center {
+  border-radius: 50% !important;
+  overflow: hidden;
+  background: transparent !important;
+}
+
+.home-page .ecosystem-center img {
+  border-radius: 50% !important;
+  background: transparent !important;
+  padding: 0 !important;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* 3. Logo Section Tentang */
+.home-page .about-brand-visual img {
+  width: 110px;
+  height: 110px;
+  object-fit: contain;
+  border-radius: 50% !important;
+  background: transparent !important;
+  padding: 0 !important;
+  display: block;
+  margin: 0 auto 20px;
+}
+
+/* Logo Store Visual jika masih digunakan */
+.home-page .store-visual-circle img {
+  border-radius: 50% !important;
+  background: transparent !important;
+  padding: 0 !important;
+  object-fit: contain;
+}
