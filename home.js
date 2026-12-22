@@ -62,9 +62,9 @@ document.addEventListener('DOMContentLoaded', function () {
 
     menuToggle.addEventListener('click', function () {
 
-      const isOpen = navbar.classList.contains('active');
-
-      updateMenu(!isOpen);
+      updateMenu(
+        !navbar.classList.contains('active')
+      );
 
     });
 
@@ -143,7 +143,10 @@ document.addEventListener('DOMContentLoaded', function () {
     const progress = scrollHeight > 0
       ? Math.min(
           100,
-          Math.max(0, (scrollTop / scrollHeight) * 100)
+          Math.max(
+            0,
+            (scrollTop / scrollHeight) * 100
+          )
         )
       : 0;
 
@@ -189,7 +192,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
 
   /* =========================================
-     DYNAMIC ACTIVE NAVIGATION
+     ACTIVE NAVIGATION
   ========================================= */
 
   const navigationLinks = Array.from(
@@ -201,9 +204,13 @@ document.addEventListener('DOMContentLoaded', function () {
 
       const href = link.getAttribute('href');
 
-      if (!href || !href.startsWith('#')) return null;
+      if (!href || !href.startsWith('#')) {
+        return null;
+      }
 
-      return document.getElementById(href.slice(1));
+      return document.getElementById(
+        href.slice(1)
+      );
 
     })
     .filter(Boolean);
@@ -243,7 +250,10 @@ document.addEventListener('DOMContentLoaded', function () {
         ? href === '#' + currentSection
         : isHome;
 
-      link.classList.toggle('is-active', isActive);
+      link.classList.toggle(
+        'is-active',
+        isActive
+      );
 
       if (isActive) {
 
@@ -295,7 +305,10 @@ document.addEventListener('DOMContentLoaded', function () {
     { passive: true }
   );
 
-  window.addEventListener('resize', handleScroll);
+  window.addEventListener(
+    'resize',
+    handleScroll
+  );
 
   handleScroll();
 
@@ -308,16 +321,16 @@ document.addEventListener('DOMContentLoaded', function () {
 
     '.hero-content,' +
     '.hero-visual,' +
-    '.section-heading,' +
-    '.brand-intro-copy,' +
-    '.brand-intro-visual,' +
-    '.solution-card,' +
-    '.solutions-note,' +
-    '.why-copy,' +
-    '.why-point,' +
+    '.home-section-heading,' +
+    '.store-banner,' +
+    '.store-category-card,' +
+    '.service-card,' +
+    '.about-layout,' +
+    '.philosophy-card,' +
+    '.why-endzyless,' +
     '.process-card,' +
     '.faq-list,' +
-    '.contact-content'
+    '.contact'
 
   );
 
@@ -334,13 +347,9 @@ document.addEventListener('DOMContentLoaded', function () {
 
           if (entry.isIntersecting) {
 
-            entry.target.classList.remove(
-              'reveal-pending'
-            );
+            entry.target.classList.add('home-reveal');
 
-            entry.target.classList.add(
-              'is-visible'
-            );
+            entry.target.classList.add('is-visible');
 
             observer.unobserve(entry.target);
 
@@ -359,9 +368,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
     revealElements.forEach(function (element) {
 
-      element.classList.add('reveal-on-scroll');
-
-      element.classList.add('reveal-pending');
+      element.classList.add('home-reveal');
 
       revealObserver.observe(element);
 
@@ -372,8 +379,9 @@ document.addEventListener('DOMContentLoaded', function () {
 
     const cardGroups = document.querySelectorAll(
 
-      '.solutions-grid,' +
-      '.why-points,' +
+      '.services-grid,' +
+      '.philosophy-grid,' +
+      '.store-categories,' +
       '.process-grid'
 
     );
@@ -384,7 +392,7 @@ document.addEventListener('DOMContentLoaded', function () {
         function (card, index) {
 
           card.style.transitionDelay =
-            Math.min(index * 0.10, 0.3) + 's';
+            Math.min(index * 0.12, 0.36) + 's';
 
           card.addEventListener(
             'transitionend',
@@ -419,13 +427,17 @@ document.addEventListener('DOMContentLoaded', function () {
      ANIMATED NUMBER COUNTER
   ========================================= */
 
-  const counters = document.querySelectorAll('[data-count]');
+  const counters = document.querySelectorAll(
+    '[data-count]'
+  );
 
   function animateCounter(element) {
 
     const target = Number(element.dataset.count);
 
-    if (!Number.isFinite(target) || target < 0) return;
+    if (!Number.isFinite(target) || target < 0) {
+      return;
+    }
 
     const suffix = element.dataset.suffix || '';
 
@@ -444,9 +456,7 @@ document.addEventListener('DOMContentLoaded', function () {
     function updateCounter(timestamp) {
 
       if (startTime === null) {
-
         startTime = timestamp;
-
       }
 
       const progress = Math.min(
@@ -454,7 +464,10 @@ document.addEventListener('DOMContentLoaded', function () {
         1
       );
 
-      const easing = 1 - Math.pow(1 - progress, 3);
+      const easing = 1 - Math.pow(
+        1 - progress,
+        3
+      );
 
       const currentValue = Math.floor(
         target * easing
@@ -464,7 +477,9 @@ document.addEventListener('DOMContentLoaded', function () {
 
       if (progress < 1) {
 
-        window.requestAnimationFrame(updateCounter);
+        window.requestAnimationFrame(
+          updateCounter
+        );
 
       } else {
 
@@ -474,7 +489,9 @@ document.addEventListener('DOMContentLoaded', function () {
 
     }
 
-    window.requestAnimationFrame(updateCounter);
+    window.requestAnimationFrame(
+      updateCounter
+    );
 
   }
 
@@ -519,29 +536,39 @@ document.addEventListener('DOMContentLoaded', function () {
 
   /* =========================================
      RUNNING TEXT CONTROL
-     FIXED PLAY / PAUSE
+     PLAY & PAUSE FIX
   ========================================= */
 
-  const marquee = document.querySelector('.home-marquee');
+  const marquee = document.querySelector(
+    '.home-marquee'
+  );
 
   const marqueeTrack = marquee
     ? marquee.querySelector('.marquee-track')
     : null;
 
-  const marqueeToggle = document.querySelector('.marquee-toggle');
+  const marqueeToggle = document.querySelector(
+    '.marquee-toggle'
+  );
 
-  if (marquee && marqueeTrack && marqueeToggle) {
+  if (
+    marquee &&
+    marqueeTrack &&
+    marqueeToggle
+  ) {
+
+    let manuallyPaused = false;
 
     function updateMarqueeButton() {
 
       const isPaused =
         reducedMotion.matches ||
-        marquee.classList.contains('is-paused');
+        manuallyPaused;
 
-      /*
-        INLINE CONTROL PREVENTS HOVER CSS
-        FROM BLOCKING THE RESUME BUTTON.
-      */
+      marquee.classList.toggle(
+        'is-paused',
+        isPaused
+      );
 
       marqueeTrack.style.animationPlayState =
         isPaused ? 'paused' : 'running';
@@ -568,31 +595,19 @@ document.addEventListener('DOMContentLoaded', function () {
 
     }
 
-
     marqueeToggle.addEventListener('click', function () {
 
       if (reducedMotion.matches) return;
 
-      marquee.classList.toggle('is-paused');
+      manuallyPaused = !manuallyPaused;
 
       updateMarqueeButton();
 
     });
 
-
     function syncMotionPreference() {
 
       marqueeToggle.hidden = reducedMotion.matches;
-
-      if (reducedMotion.matches) {
-
-        marquee.classList.add('is-paused');
-
-      } else {
-
-        marquee.classList.remove('is-paused');
-
-      }
 
       updateMarqueeButton();
 
@@ -651,11 +666,14 @@ document.addEventListener('DOMContentLoaded', function () {
      DYNAMIC FOOTER YEAR
   ========================================= */
 
-  const footerYear = document.querySelector('#footer-year');
+  const footerYear = document.querySelector(
+    '#footer-year'
+  );
 
   if (footerYear) {
 
-    footerYear.textContent = new Date().getFullYear();
+    footerYear.textContent =
+      new Date().getFullYear();
 
   }
 
