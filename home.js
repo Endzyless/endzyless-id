@@ -1,18 +1,20 @@
-/* =================================
+/* =========================================
    ENDZYLESS HOMEPAGE 2.0
    INTERACTION & ANIMATION
-================================= */
+========================================= */
 
 document.addEventListener('DOMContentLoaded', function () {
+
+  'use strict';
 
   const reducedMotion = window.matchMedia(
     '(prefers-reduced-motion: reduce)'
   );
 
 
-  /* =================================
+  /* =========================================
      LUCIDE ICONS
-  ================================= */
+  ========================================= */
 
   function refreshIcons() {
 
@@ -25,9 +27,9 @@ document.addEventListener('DOMContentLoaded', function () {
   refreshIcons();
 
 
-  /* =================================
+  /* =========================================
      MOBILE NAVIGATION
-  ================================= */
+  ========================================= */
 
   const menuToggle = document.querySelector('.menu-toggle');
   const navbar = document.querySelector('#navbar');
@@ -106,8 +108,10 @@ document.addEventListener('DOMContentLoaded', function () {
 
     window.addEventListener('resize', function () {
 
-      if (window.innerWidth > 768 &&
-          navbar.classList.contains('active')) {
+      if (
+        window.innerWidth > 768 &&
+        navbar.classList.contains('active')
+      ) {
 
         updateMenu(false);
 
@@ -120,9 +124,9 @@ document.addEventListener('DOMContentLoaded', function () {
   }
 
 
-  /* =================================
-     SCROLL PROGRESS BAR
-  ================================= */
+  /* =========================================
+     SCROLL PROGRESS
+  ========================================= */
 
   const progressBar = document.querySelector('.scroll-progress');
 
@@ -137,7 +141,10 @@ document.addEventListener('DOMContentLoaded', function () {
       window.innerHeight;
 
     const progress = scrollHeight > 0
-      ? Math.min(100, Math.max(0, (scrollTop / scrollHeight) * 100))
+      ? Math.min(
+          100,
+          Math.max(0, (scrollTop / scrollHeight) * 100)
+        )
       : 0;
 
     progressBar.style.width = progress + '%';
@@ -145,9 +152,9 @@ document.addEventListener('DOMContentLoaded', function () {
   }
 
 
-  /* =================================
+  /* =========================================
      BACK TO TOP
-  ================================= */
+  ========================================= */
 
   const backToTop = document.querySelector('.back-to-top');
 
@@ -157,7 +164,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
     backToTop.classList.toggle(
       'visible',
-      window.scrollY > 500
+      window.scrollY > 450
     );
 
   }
@@ -167,10 +174,13 @@ document.addEventListener('DOMContentLoaded', function () {
     backToTop.addEventListener('click', function () {
 
       window.scrollTo({
+
         top: 0,
+
         behavior: reducedMotion.matches
-          ? 'instant'
+          ? 'auto'
           : 'smooth'
+
       });
 
     });
@@ -178,26 +188,29 @@ document.addEventListener('DOMContentLoaded', function () {
   }
 
 
-  /* =================================
-     ACTIVE NAVIGATION
-  ================================= */
+  /* =========================================
+     DYNAMIC ACTIVE NAVIGATION
+  ========================================= */
 
   const navigationLinks = Array.from(
     document.querySelectorAll('#navbar a')
   );
 
-  const navigationSections = [
-    'produk',
-    'layanan',
-    'tentang',
-    'kontak'
-  ].map(function (id) {
+  const navigationSections = navigationLinks
+    .map(function (link) {
 
-    return document.getElementById(id);
+      const href = link.getAttribute('href');
 
-  }).filter(Boolean);
+      if (!href || !href.startsWith('#')) return null;
+
+      return document.getElementById(href.slice(1));
+
+    })
+    .filter(Boolean);
 
   function updateActiveNavigation() {
+
+    if (!navigationLinks.length) return;
 
     let currentSection = '';
 
@@ -205,7 +218,11 @@ document.addEventListener('DOMContentLoaded', function () {
 
     navigationSections.forEach(function (section) {
 
-      if (scrollPosition >= section.offsetTop) {
+      const sectionTop =
+        section.getBoundingClientRect().top +
+        window.scrollY;
+
+      if (scrollPosition >= sectionTop) {
 
         currentSection = section.id;
 
@@ -246,9 +263,9 @@ document.addEventListener('DOMContentLoaded', function () {
   }
 
 
-  /* =================================
+  /* =========================================
      OPTIMIZED SCROLL EVENT
-  ================================= */
+  ========================================= */
 
   let scrollTicking = false;
 
@@ -261,7 +278,9 @@ document.addEventListener('DOMContentLoaded', function () {
     window.requestAnimationFrame(function () {
 
       updateScrollProgress();
+
       updateBackToTop();
+
       updateActiveNavigation();
 
       scrollTicking = false;
@@ -281,23 +300,25 @@ document.addEventListener('DOMContentLoaded', function () {
   handleScroll();
 
 
-  /* =================================
+  /* =========================================
      SCROLL REVEAL ANIMATION
-  ================================= */
+  ========================================= */
 
   const revealElements = document.querySelectorAll(
+
     '.hero-content,' +
     '.hero-visual,' +
-    '.home-section-heading,' +
-    '.store-banner,' +
-    '.store-category-card,' +
-    '.service-card,' +
-    '.about-layout,' +
-    '.philosophy-card,' +
-    '.why-endzyless,' +
+    '.section-heading,' +
+    '.brand-intro-copy,' +
+    '.brand-intro-visual,' +
+    '.solution-card,' +
+    '.solutions-note,' +
+    '.why-copy,' +
+    '.why-point,' +
     '.process-card,' +
     '.faq-list,' +
-    '.contact'
+    '.contact-content'
+
   );
 
   if (
@@ -307,15 +328,21 @@ document.addEventListener('DOMContentLoaded', function () {
 
     const revealObserver = new IntersectionObserver(
 
-      function (entries) {
+      function (entries, observer) {
 
         entries.forEach(function (entry) {
 
           if (entry.isIntersecting) {
 
-            entry.target.classList.add('is-visible');
+            entry.target.classList.remove(
+              'reveal-pending'
+            );
 
-            revealObserver.unobserve(entry.target);
+            entry.target.classList.add(
+              'is-visible'
+            );
+
+            observer.unobserve(entry.target);
 
           }
 
@@ -324,14 +351,17 @@ document.addEventListener('DOMContentLoaded', function () {
       },
 
       {
-        threshold: 0.08
+        threshold: 0.08,
+        rootMargin: '0px 0px -30px 0px'
       }
 
     );
 
     revealElements.forEach(function (element) {
 
-      element.classList.add('home-reveal');
+      element.classList.add('reveal-on-scroll');
+
+      element.classList.add('reveal-pending');
 
       revealObserver.observe(element);
 
@@ -341,10 +371,11 @@ document.addEventListener('DOMContentLoaded', function () {
     /* STAGGERED CARD ANIMATION */
 
     const cardGroups = document.querySelectorAll(
-      '.services-grid,' +
-      '.philosophy-grid,' +
-      '.store-categories,' +
+
+      '.solutions-grid,' +
+      '.why-points,' +
       '.process-grid'
+
     );
 
     cardGroups.forEach(function (group) {
@@ -353,7 +384,7 @@ document.addEventListener('DOMContentLoaded', function () {
         function (card, index) {
 
           card.style.transitionDelay =
-            Math.min(index * 0.12, 0.36) + 's';
+            Math.min(index * 0.10, 0.3) + 's';
 
           card.addEventListener(
             'transitionend',
@@ -384,9 +415,9 @@ document.addEventListener('DOMContentLoaded', function () {
   }
 
 
-  /* =================================
-     ANIMATED TESTIMONIAL COUNTER
-  ================================= */
+  /* =========================================
+     ANIMATED NUMBER COUNTER
+  ========================================= */
 
   const counters = document.querySelectorAll('[data-count]');
 
@@ -425,7 +456,9 @@ document.addEventListener('DOMContentLoaded', function () {
 
       const easing = 1 - Math.pow(1 - progress, 3);
 
-      const currentValue = Math.floor(target * easing);
+      const currentValue = Math.floor(
+        target * easing
+      );
 
       element.textContent = currentValue + suffix;
 
@@ -445,14 +478,11 @@ document.addEventListener('DOMContentLoaded', function () {
 
   }
 
-  if (
-    'IntersectionObserver' in window &&
-    !reducedMotion.matches
-  ) {
+  if ('IntersectionObserver' in window) {
 
     const counterObserver = new IntersectionObserver(
 
-      function (entries) {
+      function (entries, observer) {
 
         entries.forEach(function (entry) {
 
@@ -460,7 +490,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
             animateCounter(entry.target);
 
-            counterObserver.unobserve(entry.target);
+            observer.unobserve(entry.target);
 
           }
 
@@ -480,22 +510,41 @@ document.addEventListener('DOMContentLoaded', function () {
 
     });
 
+  } else {
+
+    counters.forEach(animateCounter);
+
   }
 
 
-  /* =================================
+  /* =========================================
      RUNNING TEXT CONTROL
-  ================================= */
+     FIXED PLAY / PAUSE
+  ========================================= */
 
   const marquee = document.querySelector('.home-marquee');
 
+  const marqueeTrack = marquee
+    ? marquee.querySelector('.marquee-track')
+    : null;
+
   const marqueeToggle = document.querySelector('.marquee-toggle');
 
-  if (marquee && marqueeToggle) {
+  if (marquee && marqueeTrack && marqueeToggle) {
 
     function updateMarqueeButton() {
 
-      const isPaused = marquee.classList.contains('is-paused');
+      const isPaused =
+        reducedMotion.matches ||
+        marquee.classList.contains('is-paused');
+
+      /*
+        INLINE CONTROL PREVENTS HOVER CSS
+        FROM BLOCKING THE RESUME BUTTON.
+      */
+
+      marqueeTrack.style.animationPlayState =
+        isPaused ? 'paused' : 'running';
 
       marqueeToggle.setAttribute(
         'aria-pressed',
@@ -519,7 +568,10 @@ document.addEventListener('DOMContentLoaded', function () {
 
     }
 
+
     marqueeToggle.addEventListener('click', function () {
+
+      if (reducedMotion.matches) return;
 
       marquee.classList.toggle('is-paused');
 
@@ -527,16 +579,18 @@ document.addEventListener('DOMContentLoaded', function () {
 
     });
 
+
     function syncMotionPreference() {
 
       marqueeToggle.hidden = reducedMotion.matches;
 
-      marqueeToggle.style.display =
-        reducedMotion.matches ? 'none' : '';
-
       if (reducedMotion.matches) {
 
         marquee.classList.add('is-paused');
+
+      } else {
+
+        marquee.classList.remove('is-paused');
 
       }
 
@@ -553,14 +607,20 @@ document.addEventListener('DOMContentLoaded', function () {
         syncMotionPreference
       );
 
+    } else if (reducedMotion.addListener) {
+
+      reducedMotion.addListener(
+        syncMotionPreference
+      );
+
     }
 
   }
 
 
-  /* =================================
+  /* =========================================
      FAQ ACCORDION
-  ================================= */
+  ========================================= */
 
   const faqItems = document.querySelectorAll(
     '.faq-list details'
@@ -587,42 +647,9 @@ document.addEventListener('DOMContentLoaded', function () {
   });
 
 
-  /* =================================
-     HERO ECOSYSTEM INTERACTION
-  ================================= */
-
-  const ecosystemItems = document.querySelectorAll(
-    '.ecosystem-item[data-target]'
-  );
-
-  ecosystemItems.forEach(function (item) {
-
-    item.addEventListener('click', function () {
-
-      const targetId = item.dataset.target;
-
-      const targetSection = document.getElementById(targetId);
-
-      if (!targetSection) return;
-
-      targetSection.scrollIntoView({
-
-        behavior: reducedMotion.matches
-          ? 'instant'
-          : 'smooth',
-
-        block: 'start'
-
-      });
-
-    });
-
-  });
-
-
-  /* =================================
+  /* =========================================
      DYNAMIC FOOTER YEAR
-  ================================= */
+  ========================================= */
 
   const footerYear = document.querySelector('#footer-year');
 
@@ -633,9 +660,9 @@ document.addEventListener('DOMContentLoaded', function () {
   }
 
 
-  /* =================================
+  /* =========================================
      FINAL INITIALIZATION
-  ================================= */
+  ========================================= */
 
   refreshIcons();
 
