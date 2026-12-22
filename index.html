@@ -1,1236 +1,515 @@
 <!DOCTYPE html>
 <html lang="id">
-
 <head>
-
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!-- SEO ENDZYLESS -->
-
-  <title>Endzyless | Digital & Business Solutions</title>
-
-  <meta name="description" content="Endzyless menyediakan berbagai produk digital, aplikasi premium, pengelolaan media sosial, serta solusi kreatif untuk kebutuhan personal dan bisnis.">
-
+  <title>Endzyless | Digital &amp; Business Solutions</title>
+  <meta name="description" content="Endzyless membantu kebutuhan digital dan perkembangan bisnis melalui produk digital, pengelolaan media sosial, pembuatan konten, serta solusi kreatif.">
   <link rel="canonical" href="https://endzyless.github.io/endzyless-id/">
   <link rel="icon" type="image/png" href="logo%20endzyless.png">
-
   <meta name="author" content="Endzyless">
   <meta name="robots" content="index, follow">
 
-  <!-- SOCIAL MEDIA PREVIEW -->
-
   <meta property="og:title" content="Endzyless | One Brand. Endless Solutions.">
-  <meta property="og:description" content="Premium Quality. Accessible Solutions. Endless Possibilities.">
+  <meta property="og:description" content="Solusi digital dan kreatif untuk membantu kebutuhan personal dan perkembangan bisnis.">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Endzyless">
   <meta property="og:url" content="https://endzyless.github.io/endzyless-id/">
   <meta property="og:image" content="https://endzyless.github.io/endzyless-id/logo%20endzyless.png">
 
-  <!-- STYLESHEETS -->
-
   <link rel="stylesheet" href="style.css?v=27">
-  <link rel="stylesheet" href="home.css?v=4">
-
-  <!-- LUCIDE ICONS -->
+  <link rel="stylesheet" href="home.css?v=3">
 
   <script src="https://unpkg.com/lucide@latest" defer></script>
-  <script src="home.js?v=1" defer></script>
-
+  <script src="home.js?v=2" defer></script>
 </head>
 
 <body class="home-page">
 
-  <!-- SCROLL PROGRESS -->
-
   <div class="scroll-progress" aria-hidden="true"></div>
 
-  <!-- NAVBAR -->
+  <header class="home-header">
+    <a class="brand" href="#home" aria-label="Endzyless, kembali ke beranda">
+      <img src="logo endzyless.png" alt="Logo Endzyless">
+      <span>Endzyless</span>
+    </a>
 
-  <header>
-
-    <div class="brand">
-      <img src="logo endzyless.png" alt="Endzyless">
-      <h1>Endzyless</h1>
-    </div>
-
-    <button class="menu-toggle"
-            type="button"
-            aria-label="Buka menu"
-            aria-expanded="false"
+    <button class="menu-toggle" type="button"
+            aria-label="Buka menu" aria-expanded="false"
             aria-controls="navbar">
       <i data-lucide="menu"></i>
     </button>
 
-    <nav id="navbar">
-
-      <a href="index.html" class="is-active" aria-current="page">
-        Home
-      </a>
-
-      <a href="#produk">Produk</a>
-      <a href="#layanan">Layanan</a>
+    <nav id="navbar" aria-label="Navigasi utama">
+      <a href="#home" class="is-active" aria-current="page">Home</a>
+      <a href="#solusi">Solusi</a>
       <a href="#tentang">Tentang</a>
-
+      <a href="#cara-kerja">Cara Kerja</a>
       <a href="#kontak" class="btn-kontak">
-        Kontak
+        Hubungi Kami
         <i data-lucide="arrow-up-right"></i>
       </a>
-
     </nav>
-
   </header>
 
   <main>
 
-    <!-- =================================
-         HERO SECTION
-    ================================= -->
-
+    <!-- HERO -->
     <section class="hero" id="home">
-
-      <div class="hero-content">
-
+      <div class="hero-content reveal-on-scroll">
         <span class="hero-label">
           <i data-lucide="sparkles"></i>
           DIGITAL &amp; BUSINESS SOLUTIONS
         </span>
 
-        <h2>
-          One Brand.<br>
-          <span>Endless Solutions.</span>
-        </h2>
-
-        <div class="hero-line"></div>
+        <h1>
+          Punya kebutuhan digital?
+          <span>Mulai temukan solusinya di sini.</span>
+        </h1>
 
         <p>
-          Endzyless hadir untuk mempermudah kebutuhan
-          digital, mendukung kreativitas, dan membantu
-          bisnis berkembang melalui berbagai produk,
-          layanan, serta solusi dalam satu ekosistem.
+          Setiap bisnis punya tantangan. Setiap ide punya potensi.
+          Endzyless hadir untuk membantu kebutuhan digital, mendukung
+          kreativitas, dan membuka lebih banyak peluang untuk berkembang.
         </p>
 
         <div class="hero-buttons">
-
-          <a href="#produk" class="btn-primary">
-            Jelajahi Endzyless
+          <a href="#solusi" class="btn-primary">
+            Temukan Solusimu
             <i data-lucide="arrow-up-right"></i>
           </a>
-
           <a href="#tentang" class="btn-secondary">
-            Tentang Kami
+            Kenali Endzyless
           </a>
-
         </div>
 
+        <div class="hero-note">
+          <span class="hero-note-icon"><i data-lucide="check"></i></span>
+          <span>Satu ekosistem untuk berbagai kebutuhan.</span>
+        </div>
       </div>
 
-      <div class="hero-visual">
+      <div class="hero-visual reveal-on-scroll" aria-label="Ekosistem solusi Endzyless">
+        <div class="hero-orbit orbit-one"></div>
+        <div class="hero-orbit orbit-two"></div>
 
-        <div class="ecosystem">
-
-          <div class="ecosystem-center">
-            <img src="logo endzyless.png" alt="Endzyless Ecosystem">
-          </div>
-
-          <a href="#tentang" class="ecosystem-item technology">
-            <i data-lucide="cpu"></i>
-            Technology
-          </a>
-
-          <a href="#layanan" class="ecosystem-item business">
-            <i data-lucide="briefcase-business"></i>
-            Business
-          </a>
-
-          <a href="#layanan" class="ecosystem-item creativity">
-            <i data-lucide="palette"></i>
-            Creativity
-          </a>
-
-          <a href="#produk" class="ecosystem-item digital-store">
-            <i data-lucide="shopping-bag"></i>
-            Digital Store
-          </a>
-
+        <div class="hero-logo-card">
+          <img src="logo endzyless.png" alt="Endzyless">
+          <span>ENDZYLESS</span>
+          <small>One Brand. Endless Solutions.</small>
         </div>
 
-      </div>
-
-    </section>
-
-    <!-- =================================
-         RUNNING TEXT
-    ================================= -->
-
-    <div class="home-marquee">
-
-      <div class="marquee-track">
-
-        <div class="marquee-group">
-
-          <span>
-            <i data-lucide="gem"></i>
-            Premium Applications
-          </span>
-
-          <span>
-            <i data-lucide="smartphone"></i>
-            Social Media Management
-          </span>
-
-          <span>
-
-            <svg xmlns="http://www.w3.org/2000/svg"
-                 width="20"
-                 height="20"
-                 viewBox="0 0 24 24"
-                 fill="none"
-                 stroke="currentColor"
-                 stroke-width="2"
-                 aria-hidden="true">
-
-              <rect x="2" y="2" width="20" height="20" rx="5"/>
-              <circle cx="12" cy="12" r="4"/>
-              <circle cx="18" cy="6" r="1" fill="currentColor" stroke="none"/>
-
-            </svg>
-
-            Instagram Management
-
-          </span>
-
-          <span>
-
-            <svg xmlns="http://www.w3.org/2000/svg"
-                 width="20"
-                 height="20"
-                 viewBox="0 0 24 24"
-                 fill="currentColor"
-                 stroke="none"
-                 aria-hidden="true">
-
-              <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.9 2.9 0 1 1-2-2.76V9.4a6.35 6.35 0 1 0 5.45 6.27V8.74a8.16 8.16 0 0 0 4.77 1.52V6.81a4.85 4.85 0 0 1-1-.12z"/>
-
-            </svg>
-
-            TikTok Management
-
-          </span>
-
-          <span>
-            <i data-lucide="clapperboard"></i>
-            Photo &amp; Video Editing
-          </span>
-
-          <span>
-            <i data-lucide="briefcase-business"></i>
-            Digital &amp; Business Solutions
-          </span>
-
-        </div>
-
-        <!-- DUPLICATE FOR SEAMLESS ANIMATION -->
-
-        <div class="marquee-group" aria-hidden="true">
-
-          <span>
-            <i data-lucide="gem"></i>
-            Premium Applications
-          </span>
-
-          <span>
-            <i data-lucide="smartphone"></i>
-            Social Media Management
-          </span>
-
-          <span>
-
-            <svg xmlns="http://www.w3.org/2000/svg"
-                 width="20"
-                 height="20"
-                 viewBox="0 0 24 24"
-                 fill="none"
-                 stroke="currentColor"
-                 stroke-width="2"
-                 aria-hidden="true">
-
-              <rect x="2" y="2" width="20" height="20" rx="5"/>
-              <circle cx="12" cy="12" r="4"/>
-              <circle cx="18" cy="6" r="1" fill="currentColor" stroke="none"/>
-
-            </svg>
-
-            Instagram Management
-
-          </span>
-
-          <span>
-
-            <svg xmlns="http://www.w3.org/2000/svg"
-                 width="20"
-                 height="20"
-                 viewBox="0 0 24 24"
-                 fill="currentColor"
-                 stroke="none"
-                 aria-hidden="true">
-
-              <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.9 2.9 0 1 1-2-2.76V9.4a6.35 6.35 0 1 0 5.45 6.27V8.74a8.16 8.16 0 0 0 4.77 1.52V6.81a4.85 4.85 0 0 1-1-.12z"/>
-
-            </svg>
-
-            TikTok Management
-
-          </span>
-
-          <span>
-            <i data-lucide="clapperboard"></i>
-            Photo &amp; Video Editing
-          </span>
-
-          <span>
-            <i data-lucide="briefcase-business"></i>
-            Digital &amp; Business Solutions
-          </span>
-
-        </div>
-
-      </div>
-
-      <button class="marquee-toggle"
-              type="button"
-              aria-label="Jeda animasi teks"
-              aria-pressed="false">
-
-        <i data-lucide="pause"></i>
-
-      </button>
-
-    </div>
-
-    <!-- =================================
-         ENDZYLESS STORE
-    ================================= -->
-
-    <section class="products" id="produk">
-
-      <div class="home-section-heading">
-
-        <span class="section-label">
-          OUR DIGITAL PRODUCTS
-        </span>
-
-        <h2>Endzyless <span>Store</span></h2>
-
-        <p>Everything You Need, All in One Place</p>
-
-      </div>
-
-      <!-- STORE MAIN BANNER -->
-
-      <div class="store-banner">
-
-        <div class="store-banner-content">
-
-          <div class="store-brand">
-
-            <img src="logo endzyless store.png" alt="Endzyless Store">
-
-            <span>DIGITAL STORE</span>
-
-          </div>
-
-          <h3>Upgrade Your Digital Lifestyle</h3>
-
-          <p>
-            Endzyless Store merupakan bagian dari
-            ekosistem Endzyless yang hadir untuk
-            memenuhi berbagai kebutuhan digitalmu
-            dengan lebih praktis, mudah, dan terjangkau.
-          </p>
-
-          <p>
-            Temukan produk digital yang mendukung
-            hiburan, kreativitas, produktivitas,
-            dan aktivitas sehari-hari.
-          </p>
-
-          <!-- STORE TESTIMONIALS -->
-
-          <div class="store-testimonials">
-
-            <div class="testimonial-icon">
-              <i data-lucide="message-square-heart"></i>
-            </div>
-
-            <div class="testimonial-info">
-
-              <!-- UPDATE JUMLAH TESTIMONI DI SINI -->
-
-              <strong data-count="700" data-suffix="+">
-                700+
-              </strong>
-
-              <span>Store Customer Testimonials</span>
-
-              <small>And still growing.</small>
-
-            </div>
-
-          </div>
-
-          <a href="store.html" class="product-button">
-            Kunjungi Endzyless Store
-            <i data-lucide="arrow-up-right"></i>
-          </a>
-
-        </div>
-
-        <!-- STORE VISUAL -->
-
-        <div class="store-banner-visual" aria-hidden="true">
-
-          <div class="store-visual-circle">
-            <img src="logo endzyless store.png" alt="">
-          </div>
-
-          <div class="store-floating-icon">
-            <i data-lucide="gem"></i>
-          </div>
-
-          <div class="store-floating-icon">
-            <i data-lucide="shopping-bag"></i>
-          </div>
-
-          <div class="store-floating-icon">
-            <i data-lucide="smartphone"></i>
-          </div>
-
-          <div class="store-floating-icon">
-            <i data-lucide="sparkles"></i>
-          </div>
-
-        </div>
-
-      </div>
-
-      <!-- PRODUCT CATEGORIES -->
-
-      <div class="store-categories">
-
-        <a href="app-prem.html" class="store-category-card">
-
-          <div class="category-icon">
-            <i data-lucide="gem"></i>
-          </div>
-
-          <div class="category-content">
-
-            <h3>Premium Apps</h3>
-
-            <p>
-              Nikmati berbagai aplikasi premium
-              untuk kebutuhan hiburan,
-              produktivitas, dan kreativitas.
-            </p>
-
-            <span class="category-link">
-              Jelajahi Aplikasi Premium
-              <i data-lucide="arrow-up-right"></i>
-            </span>
-
-          </div>
-
-          <i data-lucide="arrow-up-right" class="category-arrow"></i>
-
+        <a href="#solusi" class="hero-float-card float-digital">
+          <span class="float-icon"><i data-lucide="monitor-smartphone"></i></span>
+          <span><strong>Digital</strong><small>Everyday needs</small></span>
         </a>
 
-        <!--
-          KATEGORI PRODUK BARU DAPAT
-          DITAMBAHKAN DI BAGIAN INI
-        -->
+        <a href="#solusi" class="hero-float-card float-creative">
+          <span class="float-icon"><i data-lucide="palette"></i></span>
+          <span><strong>Creativity</strong><small>Ideas into impact</small></span>
+        </a>
 
+        <a href="#solusi" class="hero-float-card float-business">
+          <span class="float-icon"><i data-lucide="briefcase-business"></i></span>
+          <span><strong>Business</strong><small>Room to grow</small></span>
+        </a>
+
+        <div class="hero-decoration decoration-dot dot-one"></div>
+        <div class="hero-decoration decoration-dot dot-two"></div>
+        <div class="hero-decoration decoration-cross">+</div>
       </div>
-
     </section>
 
-    <!-- =================================
-         OUR SERVICES
-    ================================= -->
-
-    <section class="services" id="layanan">
-
-      <div class="home-section-heading">
-
-        <span class="section-label">
-          OUR SERVICES
-        </span>
-
-        <h2>Solutions for <span>Every Need</span></h2>
-
-        <p>
-          Solusi kreatif dan digital untuk membantu
-          mewujudkan ide, membangun identitas,
-          dan mengembangkan peluang bisnis.
-        </p>
-
+    <!-- RUNNING TEXT -->
+    <div class="home-marquee" aria-label="Fokus Endzyless">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span><i data-lucide="layers"></i> Digital Solutions</span>
+          <span><i data-lucide="lightbulb"></i> Creative Ideas</span>
+          <span><i data-lucide="trending-up"></i> Business Growth</span>
+          <span><i data-lucide="sparkles"></i> Endless Possibilities</span>
+          <span><i data-lucide="handshake"></i> Solutions That Matter</span>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span><i data-lucide="layers"></i> Digital Solutions</span>
+          <span><i data-lucide="lightbulb"></i> Creative Ideas</span>
+          <span><i data-lucide="trending-up"></i> Business Growth</span>
+          <span><i data-lucide="sparkles"></i> Endless Possibilities</span>
+          <span><i data-lucide="handshake"></i> Solutions That Matter</span>
+        </div>
       </div>
 
-      <div class="services-grid">
+      <button class="marquee-toggle" type="button"
+              aria-label="Jeda animasi teks" aria-pressed="false">
+        <i data-lucide="pause"></i>
+      </button>
+    </div>
 
-        <!-- SOCIAL MEDIA MANAGEMENT -->
+    <!-- BRAND INTRO -->
+    <section class="brand-intro" id="tentang">
+      <div class="brand-intro-copy reveal-on-scroll">
+        <span class="section-label">GET TO KNOW ENDZYLESS</span>
+        <h2>
+          Bukan sekadar menyediakan produk.
+          <span>Kami membantu menemukan jalan keluar.</span>
+        </h2>
+        <p>
+          Endzyless adalah brand Digital &amp; Business Solutions yang
+          menghubungkan kebutuhan personal, teknologi, kreativitas,
+          dan bisnis dalam satu ekosistem.
+        </p>
+        <p>
+          Kami memahami bahwa kebutuhan setiap orang dan bisnis berbeda.
+          Karena itu, Endzyless terus mengembangkan produk dan layanan
+          yang relevan, praktis, dan dapat bertumbuh bersama kebutuhanmu.
+        </p>
+        <a href="#solusi" class="text-link">
+          Kenali solusi Endzyless
+          <i data-lucide="arrow-right"></i>
+        </a>
+      </div>
 
-        <article class="service-card">
+      <div class="brand-intro-visual reveal-on-scroll">
+        <div class="intro-visual-glow"></div>
+        <div class="intro-logo-wrap">
+          <img src="logo endzyless.png" alt="Logo Endzyless">
+        </div>
+        <p class="intro-kicker">ONE BRAND.</p>
+        <h3>Endless<br>Solutions.</h3>
+        <span>Digital &amp; Business Solutions</span>
+        <div class="intro-visual-caption">
+          <i data-lucide="infinity"></i>
+          <span>Built for possibilities</span>
+        </div>
+      </div>
+    </section>
 
-          <div class="service-cover">
+    <!-- SOLUTIONS -->
+    <section class="solutions-section" id="solusi">
+      <div class="section-heading reveal-on-scroll">
+        <span class="section-label">OUR SOLUTIONS</span>
+        <h2>
+          Apa yang sedang <span>kamu butuhkan?</span>
+        </h2>
+        <p>
+          Dari kebutuhan digital sehari-hari hingga dukungan untuk
+          mengembangkan bisnis dan kreativitas. Temukan titik awalmu.
+        </p>
+      </div>
 
-            <img src="sm-hero.png"
-                 alt="Social Media Management Endzyless"
-                 loading="lazy">
+      <div class="solutions-grid">
 
+        <article class="solution-card solution-premium reveal-on-scroll">
+          <div class="solution-card-top">
+            <span class="solution-index">01 / DIGITAL PRODUCT</span>
+            <div class="solution-icon"><i data-lucide="gem"></i></div>
           </div>
-
-          <div class="service-card-body">
-
-            <div class="service-icon">
-              <i data-lucide="smartphone"></i>
-            </div>
-
-            <h3>Social Media Management</h3>
-
-            <p>
-              Punya bisnis tetapi belum banyak dikenal?
-              Bangun kehadiran digital yang lebih
-              profesional melalui pengelolaan
-              media sosial dan konten yang terencana.
-            </p>
-
-            <p>
-              Cukup siapkan bahan dan informasi
-              bisnismu. Kami membantu mengolahnya
-              menjadi konten yang siap dipublikasikan.
-            </p>
-
-            <!-- INSTAGRAM & TIKTOK -->
-
-            <div class="service-platforms">
-
-              <a href="instagram-management.html">
-
-                <svg xmlns="http://www.w3.org/2000/svg"
-                     width="18"
-                     height="18"
-                     viewBox="0 0 24 24"
-                     fill="none"
-                     stroke="#E1306C"
-                     stroke-width="2"
-                     aria-hidden="true">
-
-                  <rect x="2" y="2" width="20" height="20" rx="5"/>
-                  <circle cx="12" cy="12" r="4"/>
-                  <circle cx="18" cy="6" r="1" fill="#E1306C" stroke="none"/>
-
-                </svg>
-
-                Instagram
-
-              </a>
-
-              <a href="tiktok-management.html">
-
-                <svg xmlns="http://www.w3.org/2000/svg"
-                     width="18"
-                     height="18"
-                     viewBox="0 0 24 24"
-                     fill="#000000"
-                     stroke="none"
-                     aria-hidden="true">
-
-                  <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.9 2.9 0 1 1-2-2.76V9.4a6.35 6.35 0 1 0 5.45 6.27V8.74a8.16 8.16 0 0 0 4.77 1.52V6.81a4.85 4.85 0 0 1-1-.12z"/>
-
-                </svg>
-
-                TikTok
-
-              </a>
-
-            </div>
-
-            <a href="social-media.html" class="product-button">
-              Jelajahi Layanan
-              <i data-lucide="arrow-up-right"></i>
-            </a>
-
+          <h3>Aplikasi Premium</h3>
+          <p>
+            Maksimalkan aktivitas digital dengan pilihan aplikasi
+            premium untuk kebutuhan hiburan, produktivitas, dan kreativitas.
+          </p>
+          <div class="solution-tags">
+            <span>Digital access</span>
+            <span>Premium apps</span>
           </div>
-
+          <a href="app-prem.html" class="solution-link">
+            Jelajahi Aplikasi Premium
+            <i data-lucide="arrow-up-right"></i>
+          </a>
         </article>
 
-        <!-- PHOTO & VIDEO EDITING -->
-
-        <article class="service-card">
-
-          <div class="service-cover">
-  <img src="editing-hero.png"
-       alt="Photo &amp; Video Editing Endzyless"
-       loading="lazy">
-</div>
-
-          <div class="service-card-body">
-
-            <div class="service-icon">
-              <i data-lucide="palette"></i>
-            </div>
-
-            <h3>Photo &amp; Video Editing</h3>
-
-            <p>
-              Wujudkan ide kreatifmu melalui
-              pengolahan foto dan video yang
-              menarik, profesional, dan sesuai
-              dengan kebutuhanmu.
-            </p>
-
-            <p>
-              Cocok untuk kebutuhan personal,
-              konten media sosial, promosi produk,
-              maupun berbagai proyek kreatif.
-            </p>
-
-            <div class="service-platforms">
-
-              <span>
-                <i data-lucide="image"></i>
-                Photo Editing
-              </span>
-
-              <span>
-                <i data-lucide="video"></i>
-                Video Editing
-              </span>
-
-            </div>
-
-            <a href="https://wa.me/6285141179499?text=Halo%20Endzyless%2C%20saya%20ingin%20bertanya%20tentang%20layanan%20Photo%20%26%20Video%20Editing."
-               target="_blank"
-               rel="noopener noreferrer"
-               class="product-button">
-
-              Konsultasikan Kebutuhanmu
-              <i data-lucide="arrow-up-right"></i>
-
-            </a>
-
+        <article class="solution-card solution-content reveal-on-scroll">
+          <div class="solution-card-top">
+            <span class="solution-index">02 / DIGITAL SERVICE</span>
+            <div class="solution-icon"><i data-lucide="messages-square"></i></div>
           </div>
+          <h3>Pengelolaan &amp; Pembuatan Konten</h3>
+          <p>
+            Bangun kehadiran digital yang lebih konsisten melalui
+            perencanaan, pembuatan, dan pengelolaan konten yang
+            disesuaikan dengan karakter serta tujuan bisnismu.
+          </p>
+          <div class="solution-tags">
+            <span>Content planning</span>
+            <span>Content creation</span>
+          </div>
+          <a href="social-media.html" class="solution-link">
+            Jelajahi Layanan
+            <i data-lucide="arrow-up-right"></i>
+          </a>
+        </article>
 
+        <article class="solution-card solution-editing reveal-on-scroll">
+          <div class="solution-card-top">
+            <span class="solution-index">03 / CREATIVE SERVICE</span>
+            <div class="solution-icon"><i data-lucide="clapperboard"></i></div>
+          </div>
+          <h3>Photo &amp; Video Editing</h3>
+          <p>
+            Ubah ide dan materi visual menjadi konten yang lebih
+            menarik untuk kebutuhan personal, promosi produk,
+            maupun komunikasi bisnis.
+          </p>
+          <div class="solution-tags">
+            <span>Photo editing</span>
+            <span>Video editing</span>
+          </div>
+          <a href="https://wa.me/6285141179499?text=Halo%20Endzyless%2C%20saya%20ingin%20bertanya%20tentang%20layanan%20Photo%20%26%20Video%20Editing."
+             target="_blank" rel="noopener noreferrer" class="solution-link">
+            Konsultasikan Kebutuhanmu
+            <i data-lucide="arrow-up-right"></i>
+          </a>
         </article>
 
       </div>
 
-    </section>
-
-    <!-- =================================
-         ABOUT ENDZYLESS
-    ================================= -->
-
-    <section class="about" id="tentang">
-
-      <div class="about-layout">
-
-        <div class="about-content">
-
-          <span class="section-label">
-            ABOUT ENDZYLESS
-          </span>
-
-          <h2>
-            Lebih dari Sekadar
-            <span>Brand Digital</span>
-          </h2>
-
-          <div class="about-line"></div>
-
-          <p>
-            Endzyless merupakan brand yang
-            mengintegrasikan berbagai kebutuhan
-            personal, teknologi, kreativitas,
-            dan bisnis dalam satu ekosistem.
-          </p>
-
-          <p>
-            Kami percaya bahwa setiap kebutuhan
-            memiliki solusi dan setiap peluang
-            memiliki potensi untuk dikembangkan.
-          </p>
-
-          <p>
-            Melalui berbagai produk dan layanan,
-            Endzyless berkomitmen menghadirkan
-            kualitas, kemudahan, dan berbagai
-            kemungkinan untuk terus berkembang.
-          </p>
-
-        </div>
-
-        <div class="about-brand-visual">
-
-          <img src="logo endzyless.png"
-               alt="Endzyless"
-               loading="lazy">
-
-          <h3>One Brand.<br>Endless Solutions.</h3>
-
-          <p>Digital &amp; Business Solutions</p>
-
-          <p>
-            Connecting Technology, Creativity,
-            and Business Opportunities.
-          </p>
-
-        </div>
-
-      </div>
-
-    </section>
-
-    <!-- =================================
-         OUR PHILOSOPHY
-    ================================= -->
-
-    <section class="philosophy" id="filosofi">
-
-      <div class="home-section-heading">
-
-        <span class="section-label">
-          OUR PHILOSOPHY
-        </span>
-
-        <h2>What We Believe In</h2>
-
+      <div class="solutions-note reveal-on-scroll">
+        <span class="solutions-note-icon"><i data-lucide="plus"></i></span>
         <p>
-          Tiga nilai yang menjadi dasar
-          perjalanan Endzyless.
+          Ini baru awal. <strong>Lebih banyak solusi akan hadir</strong>
+          seiring berkembangnya kebutuhan dan ekosistem Endzyless.
         </p>
-
       </div>
-
-      <div class="philosophy-grid">
-
-        <div class="philosophy-card premium">
-
-          <div class="philosophy-icon">
-            <i data-lucide="gem"></i>
-          </div>
-
-          <h3>Premium Quality</h3>
-
-          <p>
-            Mengutamakan kualitas dalam setiap
-            produk dan layanan untuk memberikan
-            pengalaman yang bernilai bagi pelanggan.
-          </p>
-
-        </div>
-
-        <div class="philosophy-card accessible">
-
-          <div class="philosophy-icon">
-            <i data-lucide="globe"></i>
-          </div>
-
-          <h3>Accessible Solutions</h3>
-
-          <p>
-            Menghadirkan solusi yang praktis,
-            mudah dijangkau, dan sesuai dengan
-            berbagai kebutuhan pelanggan.
-          </p>
-
-        </div>
-
-        <div class="philosophy-card endless">
-
-          <div class="philosophy-icon">
-            <i data-lucide="infinity"></i>
-          </div>
-
-          <h3>Endless Possibilities</h3>
-
-          <p>
-            Terus berkembang, beradaptasi,
-            dan membuka peluang baru tanpa
-            membatasi diri pada satu bidang.
-          </p>
-
-        </div>
-
-      </div>
-
     </section>
 
-    <!-- =================================
-         WHY ENDZYLESS
-    ================================= -->
-
-    <section class="why-endzyless">
-
-      <span class="why-label">WHY ENDZYLESS?</span>
-
-      <h2>Your Satisfaction, Our Priority</h2>
-
-      <p class="why-description">
-        Kami menghubungkan kebutuhan digital,
-        kreativitas, dan peluang bisnis
-        dalam satu ekosistem.
-      </p>
-
-      <div class="why-grid">
-
-        <div class="why-item">
-
-          <div class="why-icon">
-            <i data-lucide="layers"></i>
-          </div>
-
-          <div>
-
-            <h3>Integrated Solutions</h3>
-
-            <p>
-              Berbagai kebutuhan digital
-              dan bisnis dalam satu brand.
-            </p>
-
-          </div>
-
-        </div>
-
-        <div class="why-item">
-
-          <div class="why-icon">
-            <i data-lucide="shield-check"></i>
-          </div>
-
-          <div>
-
-            <h3>Quality &amp; Value</h3>
-
-            <p>
-              Mengutamakan kualitas dan
-              nilai dalam produk serta layanan.
-            </p>
-
-          </div>
-
-        </div>
-
-        <div class="why-item">
-
-          <div class="why-icon">
-            <i data-lucide="zap"></i>
-          </div>
-
-          <div>
-
-            <h3>Easy Accessibility</h3>
-
-            <p>
-              Produk dan layanan yang
-              praktis serta mudah dijangkau.
-            </p>
-
-          </div>
-
-        </div>
-
-        <div class="why-item">
-
-          <div class="why-icon">
-            <i data-lucide="trending-up"></i>
-          </div>
-
-          <div>
-
-            <h3>Continuous Growth</h3>
-
-            <p>
-              Terus berkembang mengikuti
-              teknologi dan kebutuhan pelanggan.
-            </p>
-
-          </div>
-
-        </div>
-
-      </div>
-
-    </section>
-
-    <!-- =================================
-         HOW IT WORKS
-    ================================= -->
-
-    <section class="home-process" id="cara-pesan">
-
-      <div class="home-section-heading">
-
-        <span class="section-label">
-          HOW IT WORKS
-        </span>
-
-        <h2>Your Needs, <span>Made Simple</span></h2>
-
+    <!-- WHY ENDZYLESS -->
+    <section class="why-section">
+      <div class="why-copy reveal-on-scroll">
+        <span class="section-label section-label-light">WHY ENDZYLESS?</span>
+        <h2>
+          Fokus pada kebutuhanmu.
+          <span>Bergerak menuju solusi.</span>
+        </h2>
         <p>
-          Temukan solusi yang kamu butuhkan
-          melalui tiga langkah sederhana.
+          Kami ingin membuat proses menemukan solusi terasa lebih mudah.
+          Bukan menambah kerumitan, tetapi membantu kamu melangkah
+          dengan lebih percaya diri.
         </p>
+        <a href="#kontak" class="why-cta">
+          Mulai terhubung
+          <i data-lucide="arrow-up-right"></i>
+        </a>
+      </div>
 
+      <div class="why-points">
+        <article class="why-point reveal-on-scroll">
+          <span class="why-point-number">01</span>
+          <div class="why-point-icon"><i data-lucide="blocks"></i></div>
+          <div>
+            <h3>Beragam kebutuhan, satu ekosistem</h3>
+            <p>Produk dan layanan yang saling melengkapi dalam satu brand.</p>
+          </div>
+        </article>
+
+        <article class="why-point reveal-on-scroll">
+          <span class="why-point-number">02</span>
+          <div class="why-point-icon"><i data-lucide="target"></i></div>
+          <div>
+            <h3>Solusi yang relevan</h3>
+            <p>Berangkat dari kebutuhan, bukan sekadar mengikuti tren.</p>
+          </div>
+        </article>
+
+        <article class="why-point reveal-on-scroll">
+          <span class="why-point-number">03</span>
+          <div class="why-point-icon"><i data-lucide="rocket"></i></div>
+          <div>
+            <h3>Bertumbuh dan terus berkembang</h3>
+            <p>Terbuka pada ide, peluang, dan kebutuhan baru.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="process-section" id="cara-kerja">
+      <div class="section-heading reveal-on-scroll">
+        <span class="section-label">HOW IT WORKS</span>
+        <h2>Mulai dari kebutuhanmu. <span>Kami bantu langkah berikutnya.</span></h2>
+        <p>
+          Tidak perlu bingung harus mulai dari mana.
+          Kenali kebutuhanmu, temukan solusi, lalu hubungi kami.
+        </p>
       </div>
 
       <div class="process-grid">
-
-        <div class="process-card">
-
+        <article class="process-card reveal-on-scroll">
           <span class="process-number">01</span>
+          <div class="process-icon"><i data-lucide="search"></i></div>
+          <h3>Temukan kebutuhan</h3>
+          <p>Kenali hal yang ingin kamu tingkatkan, selesaikan, atau kembangkan.</p>
+        </article>
 
-          <div class="process-icon">
-            <i data-lucide="search"></i>
-          </div>
-
-          <h3>Explore</h3>
-
-          <p>
-            Jelajahi berbagai produk dan layanan
-            Endzyless, kemudian pilih yang
-            sesuai dengan kebutuhanmu.
-          </p>
-
-        </div>
-
-        <div class="process-card">
-
+        <article class="process-card reveal-on-scroll">
           <span class="process-number">02</span>
+          <div class="process-icon"><i data-lucide="compass"></i></div>
+          <h3>Pilih solusi</h3>
+          <p>Jelajahi produk dan layanan yang paling sesuai dengan kebutuhanmu.</p>
+        </article>
 
-          <div class="process-icon">
-            <i data-lucide="messages-square"></i>
-          </div>
-
-          <h3>Connect</h3>
-
-          <p>
-            Hubungi kami untuk melakukan
-            pemesanan, mendapatkan informasi,
-            atau mengonsultasikan kebutuhanmu.
-          </p>
-
-        </div>
-
-        <div class="process-card">
-
+        <article class="process-card reveal-on-scroll">
           <span class="process-number">03</span>
-
-          <div class="process-icon">
-            <i data-lucide="check-circle"></i>
-          </div>
-
-          <h3>Get Your Solution</h3>
-
-          <p>
-            Dapatkan produk atau layanan
-            sesuai dengan pilihan dan
-            kesepakatan pemesananmu.
-          </p>
-
-        </div>
-
+          <div class="process-icon"><i data-lucide="messages-square"></i></div>
+          <h3>Mulai terhubung</h3>
+          <p>Hubungi Endzyless untuk bertanya, berkonsultasi, atau melakukan pemesanan.</p>
+        </article>
       </div>
-
     </section>
 
-    <!-- =================================
-         FREQUENTLY ASKED QUESTIONS
-    ================================= -->
-
-    <section class="home-faq" id="faq">
-
-      <div class="home-section-heading">
-
-        <span class="section-label">
-          FREQUENTLY ASKED QUESTIONS
-        </span>
-
-        <h2>
-          Got Questions?
-          <span>We've Got Answers</span>
-        </h2>
-
-        <p>
-          Informasi yang mungkin ingin
-          kamu ketahui tentang Endzyless.
-        </p>
-
+    <!-- FAQ -->
+    <section class="faq-section" id="faq">
+      <div class="section-heading reveal-on-scroll">
+        <span class="section-label">FREQUENTLY ASKED QUESTIONS</span>
+        <h2>Ada yang ingin <span>kamu tanyakan?</span></h2>
+        <p>Beberapa hal yang mungkin ingin kamu ketahui sebelum mengenal Endzyless lebih jauh.</p>
       </div>
 
-      <div class="faq-list">
-
+      <div class="faq-list reveal-on-scroll">
         <details>
-
           <summary>Apa itu Endzyless?</summary>
-
           <p>
-            Endzyless adalah brand Digital &amp;
-            Business Solutions yang menghadirkan
-            berbagai produk digital, layanan kreatif,
-            dan solusi bisnis dalam satu ekosistem.
+            Endzyless adalah brand Digital &amp; Business Solutions yang
+            menghadirkan produk digital, layanan kreatif, dan solusi
+            untuk membantu kebutuhan personal maupun perkembangan bisnis.
           </p>
-
         </details>
 
         <details>
-
-          <summary>
-            Apa perbedaan Endzyless dan Endzyless Store?
-          </summary>
-
+          <summary>Apa saja solusi yang tersedia saat ini?</summary>
           <p>
-            Endzyless merupakan brand utama yang
-            menaungi berbagai produk dan layanan.
-            Endzyless Store merupakan bagian dari
-            Endzyless yang berfokus pada penyediaan
-            produk digital.
+            Saat ini Endzyless menghadirkan Aplikasi Premium,
+            Pengelolaan &amp; Pembuatan Konten, serta Photo &amp; Video Editing.
+            Solusi lainnya akan dikembangkan secara bertahap.
           </p>
-
         </details>
 
         <details>
-
-          <summary>Produk apa saja yang tersedia?</summary>
-
+          <summary>Apakah Endzyless hanya melayani kebutuhan bisnis?</summary>
           <p>
-            Saat ini kamu dapat menjelajahi kategori
-            Premium Apps melalui Endzyless Store.
-            Informasi aplikasi, paket, dan harga
-            tersedia pada halaman produk terkait.
+            Tidak. Produk dan layanan Endzyless dapat ditujukan untuk
+            kebutuhan personal maupun bisnis, tergantung jenis solusi
+            dan ketentuan pada masing-masing layanan.
           </p>
-
         </details>
 
         <details>
-
-          <summary>
-            Apakah Endzyless menyediakan jasa
-            pengelolaan media sosial?
-          </summary>
-
+          <summary>Bagaimana cara mengetahui detail produk atau layanan?</summary>
           <p>
-            Ya. Endzyless menyediakan layanan
-            Social Media Management untuk
-            Instagram dan TikTok, termasuk
-            perencanaan konten, editing,
-            publikasi, dan pengelolaan sesuai
-            paket yang dipilih.
+            Kamu dapat membuka halaman detail pada masing-masing solusi
+            untuk melihat informasi lebih lanjut. Jika masih memiliki
+            pertanyaan, silakan hubungi kami melalui WhatsApp.
           </p>
-
         </details>
 
         <details>
-
-          <summary>
-            Apakah saya bisa berkonsultasi sebelum memesan?
-          </summary>
-
+          <summary>Bisakah saya berkonsultasi sebelum memesan?</summary>
           <p>
-            Kamu dapat menghubungi Endzyless
-            melalui WhatsApp untuk mendiskusikan
-            kebutuhan, mengetahui pilihan layanan,
-            serta mendapatkan informasi sebelum
-            melakukan pemesanan.
+            Tentu. Hubungi Endzyless melalui WhatsApp untuk menyampaikan
+            kebutuhanmu dan mendapatkan informasi sebelum melakukan pemesanan.
           </p>
-
         </details>
-
-        <details>
-
-          <summary>Bagaimana cara melakukan pemesanan?</summary>
-
-          <p>
-            Pilih produk atau layanan yang
-            kamu butuhkan, kemudian ikuti
-            petunjuk pemesanan pada halaman
-            terkait atau hubungi kami melalui
-            WhatsApp.
-          </p>
-
-        </details>
-
       </div>
-
     </section>
 
-    <!-- =================================
-         CONTACT & CALL TO ACTION
-    ================================= -->
+    <!-- CONTACT CTA -->
+    <section class="contact-section" id="kontak">
+      <div class="contact-orb contact-orb-one"></div>
+      <div class="contact-orb contact-orb-two"></div>
 
-    <section class="contact" id="kontak">
-
-      <span class="section-label">LET'S CONNECT</span>
-
-      <h2>Let's Grow <span>Beyond Limits</span></h2>
-
-      <p>
-        Apa pun kebutuhan digitalmu, setiap
-        ide memiliki potensi dan setiap
-        peluang memiliki kemungkinan.
-      </p>
-
-      <p>
-        Temukan solusi yang tepat
-        bersama Endzyless.
-      </p>
-
-      <div class="contact-buttons">
-
-        <a href="https://wa.me/6285141179499"
-           target="_blank"
-           rel="noopener noreferrer"
-           class="contact-primary">
-
-          <i data-lucide="message-circle"></i>
-          Hubungi Kami
-          <i data-lucide="arrow-up-right"></i>
-
-        </a>
-
-        <a href="#layanan" class="contact-secondary">
-
-          Jelajahi Layanan
-          <i data-lucide="arrow-right"></i>
-
-        </a>
-
+      <div class="contact-content reveal-on-scroll">
+        <span class="section-label">LET'S CONNECT</span>
+        <h2>
+          Punya sesuatu yang ingin dikembangkan?
+          <span>Mari mulai bersama.</span>
+        </h2>
+        <p>
+          Ceritakan kebutuhanmu. Kami siap membantu menemukan
+          langkah dan solusi yang tepat bersama Endzyless.
+        </p>
+        <div class="contact-buttons">
+          <a href="https://wa.me/6285141179499"
+             target="_blank" rel="noopener noreferrer" class="contact-primary">
+            <i data-lucide="message-circle"></i>
+            Hubungi Endzyless
+            <i data-lucide="arrow-up-right"></i>
+          </a>
+          <a href="#solusi" class="contact-secondary">
+            Jelajahi Solusi
+            <i data-lucide="arrow-right"></i>
+          </a>
+        </div>
       </div>
-
     </section>
 
   </main>
 
-  <!-- =================================
-       FOOTER
-  ================================= -->
-
+  <!-- FOOTER -->
   <footer class="site-footer">
-
     <div class="footer-grid">
-
       <div class="footer-brand">
-
-        <img src="logo endzyless.png"
-             alt="Endzyless"
-             loading="lazy">
-
-        <h2>Endzyless</h2>
-
-        <p class="footer-slogan">
-          One Brand. Endless Solutions.
-        </p>
-
-        <p>Digital &amp; Business Solutions</p>
-
-        <p>
-          Premium Quality. Accessible Solutions.
-          Endless Possibilities.
-        </p>
-
-      </div>
-
-      <div class="footer-links">
-
-        <h3>Explore</h3>
-
-        <a href="index.html">Home</a>
-        <a href="store.html">Endzyless Store</a>
-        <a href="app-prem.html">Premium Apps</a>
-        <a href="social-media.html">Social Media Management</a>
-        <a href="#tentang">Tentang Kami</a>
-        <a href="#faq">FAQ</a>
-
-      </div>
-
-      <div class="footer-links">
-
-        <h3>Connect</h3>
-
-        <a href="https://www.instagram.com/endzyless.id/"
-           target="_blank"
-           rel="noopener noreferrer">
-
-          <svg xmlns="http://www.w3.org/2000/svg"
-               width="18"
-               height="18"
-               viewBox="0 0 24 24"
-               fill="none"
-               stroke="currentColor"
-               stroke-width="2"
-               aria-hidden="true">
-
-            <rect x="2" y="2" width="20" height="20" rx="5"/>
-            <circle cx="12" cy="12" r="4"/>
-            <circle cx="18" cy="6" r="1" fill="currentColor" stroke="none"/>
-
-          </svg>
-
-          Instagram @endzyless.id
-
+        <a href="#home" class="footer-brand-heading">
+          <img src="logo endzyless.png" alt="Logo Endzyless" loading="lazy">
+          <span>Endzyless</span>
         </a>
+        <p class="footer-slogan">One Brand. Endless Solutions.</p>
+        <p>Digital &amp; Business Solutions</p>
+        <p class="footer-description">
+          Menghubungkan kebutuhan digital, kreativitas, dan peluang bisnis
+          dalam satu ekosistem.
+        </p>
+      </div>
 
+      <div class="footer-links">
+        <h3>Explore</h3>
+        <a href="#home">Home</a>
+        <a href="#solusi">Produk &amp; Layanan</a>
+        <a href="#tentang">Tentang Endzyless</a>
+        <a href="#cara-kerja">Cara Kerja</a>
+        <a href="#faq">FAQ</a>
+      </div>
+
+      <div class="footer-links">
+        <h3>Our Solutions</h3>
+        <a href="app-prem.html">Aplikasi Premium</a>
+        <a href="social-media.html">Pengelolaan &amp; Pembuatan Konten</a>
+        <a href="https://wa.me/6285141179499?text=Halo%20Endzyless%2C%20saya%20ingin%20bertanya%20tentang%20layanan%20editing."
+           target="_blank" rel="noopener noreferrer">Photo &amp; Video Editing</a>
+      </div>
+
+      <div class="footer-links">
+        <h3>Connect</h3>
+        <a href="https://www.instagram.com/endzyless.id/"
+           target="_blank" rel="noopener noreferrer">
+          <i data-lucide="instagram"></i>
+          Instagram @endzyless.id
+        </a>
         <a href="https://wa.me/6285141179499"
-           target="_blank"
-           rel="noopener noreferrer">
-
+           target="_blank" rel="noopener noreferrer">
           <i data-lucide="message-circle"></i>
           WhatsApp 0851-4117-9499
-
         </a>
-
       </div>
-
     </div>
 
     <div class="footer-bottom">
-
-      © <span id="footer-year">2026</span>
-      Endzyless. All rights reserved.
-
+      <span>© <span id="footer-year">2026</span> Endzyless. All rights reserved.</span>
+      <a href="#home">Back to top <i data-lucide="arrow-up"></i></a>
     </div>
-
   </footer>
 
-  <!-- =================================
-       BACK TO TOP
-  ================================= -->
-
-  <button class="back-to-top"
-          type="button"
-          aria-label="Kembali ke atas"
-          title="Kembali ke atas">
-
+  <button class="back-to-top" type="button"
+          aria-label="Kembali ke atas" title="Kembali ke atas">
     <i data-lucide="arrow-up"></i>
-
   </button>
-
-  <!-- =================================
-       FLOATING WHATSAPP
-  ================================= -->
 
   <a href="https://wa.me/6285141179499"
      class="floating-whatsapp"
-     target="_blank"
-     rel="noopener noreferrer"
+     target="_blank" rel="noopener noreferrer"
      aria-label="Hubungi Endzyless melalui WhatsApp">
-
     <i data-lucide="message-circle"></i>
-
   </a>
 
 </body>
-
 </html>
